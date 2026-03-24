@@ -1,0 +1,15 @@
+{
+  "article_id": 19078,
+  "stage_key": "article_scoring",
+  "attempt_count": 2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "text": "[raw.chat_response]\n{\"model\":\"qwen3:4b\",\"created_at\":\"2026-03-24T15:08:18.2943658Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"id\\\": 19078,\\n  \\\"title\\\": \\\"Illinois Senate race comes down to Juliana Stratton, Don Tracy\\\",\\n  \\\"description\\\": \\\"The Tuesday primary set the general election battle for Illinois’ U.S. Senate seat between Lt. Gov. Juliana Stratton and former GOP chair Don Tracy.\\\"\\n  }\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":2854116300,\"load_duration\":81309400,\"prompt_eval_count\":4096,\"prompt_eval_duration\":1359499800,\"eval_count\":72,\"eval_duration\":1204967500}"
+    },
+    {
+      "attempt": 2,
+      "text": "[message.content]\n{\n  \"id\": 19078,\n  \"title\": \"Illinois Senate race comes down to Juliana Stratton, Don Tracy\",\n  \"description\": \"The Tuesday primary set the general election battle for Illinois’ U.S. Senate seat between Lt. Gov. Juliana Stratton and former GOP chair Don Tracy.\"\n  }"
+    }
+  ]
+}

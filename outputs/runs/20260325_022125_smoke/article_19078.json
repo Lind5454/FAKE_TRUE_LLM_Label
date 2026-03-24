@@ -1,0 +1,64 @@
+{
+  "article_meta": {
+    "id": 19078,
+    "provider": "gnews",
+    "source": "NBC 5 Chicago",
+    "title": "Illinois Senate race comes down to Juliana Stratton, Don Tracy",
+    "description": "The Tuesday primary set the general election battle for Illinois’ U.S. Senate seat between Lt. Gov. Juliana Stratton and former GOP chair Don Tracy.",
+    "url": "https://www.nbcchicago.com/news/local/chicago-politics/don-tracy-says-hes-ready-for-senate-election-battle-vs-juliana-stratton/3910482/",
+    "canonical_url": "https://www.nbcchicago.com/news/local/chicago-politics/don-tracy-says-hes-ready-for-senate-election-battle-vs-juliana-stratton/3910482/",
+    "published_at": "2026-03-19T00:46:41+00:00"
+  },
+  "selection_meta": {
+    "selected_for_trial": true,
+    "selection_reason": "quality=90.0, relevance=100.0, words=488, unique_terms=6",
+    "content_source_used": "content",
+    "notes": []
+  },
+  "headline_analysis": {
+    "headline_contains_claim": false,
+    "headline_claims": [],
+    "headline_clickbait_score_raw": 0.0,
+    "headline_clickbait_score": 0.0,
+    "headline_sensationalism_score_raw": 0.0,
+    "headline_sensationalism_score": 0.0,
+    "headline_emotional_loading_score_raw": 0.0,
+    "headline_emotional_loading_score": 0.0,
+    "headline_body_alignment_score_raw": 0.0,
+    "headline_body_alignment_score": 0.0
+  },
+  "body_claims": [],
+  "article_level_analysis": {},
+  "execution_meta": {
+    "model": "qwen3:4b",
+    "mode": "smoke",
+    "stages_run": [
+      "headline",
+      "smoke_skip_after_headline"
+    ],
+    "parse_warnings": [],
+    "model_warnings": [
+      "smoke mode: skipped Stage B/C/D by design"
+    ],
+    "claim_scoring_issue_breakdown": {
+      "missing_fields": {
+        "count": 0,
+        "examples": []
+      },
+      "invalid_labels": {
+        "count": 0,
+        "examples": []
+      },
+      "out_of_range_scores": {
+        "count": 0,
+        "examples": []
+      }
+    },
+    "raw_response_files": {
+      "headline": [
+        "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_022125_smoke\\raw_stage_responses\\article_19078\\stage_a_headline.json"
+      ]
+    },
+    "completion_status": "complete"
+  }
+}

@@ -1,0 +1,40 @@
+[thinking]
+{
+  "body_claims": [
+    {
+      "claim_id": "C9",
+      "claim_text": "My top priority is to reduce the cost of living for all Illinoisans, especially the working families.",
+      "source_span": "My top priority is to reduce the cost of living for all Illinoisans, especially the working families,"
+    },
+    {
+      "claim_id": "C10",
+      "claim_text": "Democrats say they want to do that too. We agree on that. That is a big issue, but their solution to the affordability is more government subsidies, more government spending, which just causes inflation like we had added with Joe Biden.",
+      "source_span": "Democrats say they want to do that too. We agree on that. That is a big issue, but their solution to the affordability is more government subsidies, more government spending, which just causes inflation like we had added with Joe Biden."
+    },
+    {
+      "claim_id": "C11",
+      "claim_text": "Our solution is to look at the root causes of inflation and to work on that.",
+      "source_span": "Our solution is to look at the root causes of inflation and to work on that."
+    },
+    {
+      "claim_id": "C12",
+      "claim_text": "Tracy says he is confident he can fundraise, but that he’ll require the backing of state and federal Republican officials to have a chance in the race.",
+      "source_span": "Tracy says he is confident he can fundraise, but that he’ll require the backing of state and federal Republican officials to have a chance in the race."
+    },
+    {
+      "claim_id": "C13",
+      "claim_text": "For her part, Stratton says she is already pivoting to the general election, but that she’s not solely satisfied with a primary win that saw her fend off Reps. Raja Krishnamoorthi and Robin Kelly.",
+      "source_span": "For her part, Stratton says she is already pivoting to the general election, but that she’s not solely satisfied with a primary win that saw her fend off Reps. Raja Krishnamoorthi and Robin Kelly."
+    },
+    {
+      "claim_id": "C14",
+      "claim_text": "I'm not taking anything for granted,” she said.",
+      "source_span": "I'm not taking anything for granted,” she said."
+    },
+    {
+      "claim_id": "C15",
+      "claim_text": "I am going to work hard. I'm going to reach out to voters. I'm going to do my part to continue to unify our party and make sure that we are really tapped into what voters are looking for right now.",
+      "source_span": "I am going to work hard. I'm going to reach out to voters. I'm going to do my part to continue to unify our party and make sure that we are really tapped into what voters are looking for right now."
+    }
+  ]
+}

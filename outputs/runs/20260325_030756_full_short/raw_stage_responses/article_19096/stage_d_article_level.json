@@ -1,0 +1,15 @@
+{
+  "article_id": 19096,
+  "stage_key": "article_scoring",
+  "attempt_count": 2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "text": "[raw.chat_response]\n{\"model\":\"qwen3:8b\",\"created_at\":\"2026-03-24T16:14:56.2291378Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"emotional_intensity_raw\\\": 1.0,\\n  \\\"inflammatory_language_raw\\\": 1.0,\\n  \\\"fear_outrage_raw\\\": 1.0,\\n  \\\"loaded_modifiers_raw\\\": 1.0,\\n  \\\"sensationalism_raw\\\": 1.0,\\n  \\\"hedging_misuse_raw\\\": 1.0,\\n  \\\"clickbait_patterns_raw\\\": 1.0,\\n  \\\"oversimplification_raw\\\": 1.0,\\n  \\\"topic_sensitivity_score_raw\\\": 2.0,\\n  \\\"topic_primary_label\\\": \\\"elections\\\"\\n}\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":5759903500,\"load_duration\":76796000,\"prompt_eval_count\":4096,\"prompt_eval_duration\":2217490000,\"eval_count\":129,\"eval_duration\":3339327600}"
+    },
+    {
+      "attempt": 2,
+      "text": "[message.content]\n{\n  \"emotional_intensity_raw\": 1.0,\n  \"inflammatory_language_raw\": 1.0,\n  \"fear_outrage_raw\": 1.0,\n  \"loaded_modifiers_raw\": 1.0,\n  \"sensationalism_raw\": 1.0,\n  \"hedging_misuse_raw\": 1.0,\n  \"clickbait_patterns_raw\": 1.0,\n  \"oversimplification_raw\": 1.0,\n  \"topic_sensitivity_score_raw\": 2.0,\n  \"topic_primary_label\": \"elections\"\n}"
+    }
+  ]
+}

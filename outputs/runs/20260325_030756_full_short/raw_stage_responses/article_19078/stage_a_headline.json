@@ -1,0 +1,15 @@
+{
+  "article_id": 19078,
+  "stage_key": "headline",
+  "attempt_count": 2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "text": "[raw.chat_response]\n{\"model\":\"qwen3:8b\",\"created_at\":\"2026-03-24T16:08:02.0243977Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"headline_contains_claim\\\":true,\\\"headline_claims\\\":[\\\"The Tuesday primary set the general election battle for Illinois’ U.S. Senate seat between Lt. Gov. Juliana Stratton and former GOP chair Don Tracy.\\\"],\\\"headline_clickbait_score_raw\\\":1,\\\"headline_clickbait_score\\\":0.2,\\\"headline_sensationalism_score_raw\\\":1,\\\"headline_sensationalism_score\\\":0.2,\\\"headline_emotional_loading_score_raw\\\":1,\\\"headline_emotional_loading_score\\\":0.2,\\\"headline_body_alignment_score_raw\\\":0,\\\"headline_body_alignment_score\\\":0.0}\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":3507811300,\"load_duration\":86158200,\"prompt_eval_count\":2441,\"prompt_eval_duration\":281771900,\"eval_count\":121,\"eval_duration\":3021090000}"
+    },
+    {
+      "attempt": 2,
+      "text": "[message.content]\n{\"headline_contains_claim\":true,\"headline_claims\":[\"The Tuesday primary set the general election battle for Illinois’ U.S. Senate seat between Lt. Gov. Juliana Stratton and former GOP chair Don Tracy.\"],\"headline_clickbait_score_raw\":1,\"headline_clickbait_score\":0.2,\"headline_sensationalism_score_raw\":1,\"headline_sensationalism_score\":0.2,\"headline_emotional_loading_score_raw\":1,\"headline_emotional_loading_score\":0.2,\"headline_body_alignment_score_raw\":0,\"headline_body_alignment_score\":0.0}"
+    }
+  ]
+}

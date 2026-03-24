@@ -1,0 +1,15 @@
+{
+  "article_id": 19096,
+  "stage_key": "claim_scoring_b3_single_C15",
+  "attempt_count": 2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "text": "[raw.chat_response]\n{\"model\":\"qwen3:4b\",\"created_at\":\"2026-03-24T15:24:30.5455281Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"body_claims\\\": [\\n    {\\n      \\\"claim_id\\\": \\\"C15\\\",\\n      \\\"claim_text\\\": \\\"Former U.S. Rep. Melissa Bean won the Democratic nomination and advances to face Republican Jennifer Davis.\\\",\\n      \\\"source_span\\\": \\\"Former U.S. Rep. Melissa Bean won the Democratic nomination and advances to face Republican Jennifer Davis.\\\",\\n      \\\"claim_type\\\": \\\"statistical\\\",\\n      \\\"source_text\\\": \\\"Former U.S. Rep. Melissa Bean won the Democratic nomination and advances to face Republican Jennifer Davis.\\\",\\n      \\\"source_entity\\\": \\\"Melissa Bean\\\",\\n      \\\"attribution_label\\\": \\\"named_verifiable\\\",\\n      \\\"attribution_score_raw\\\": 4,\\n      \\\"attribution_score\\\": 1.0,\\n      \\\"verifiability_score_raw\\\": 4,\\n      \\\"verifiability_score\\\": 1.0,\\n      \\\"emotional_loading_score_raw\\\": 0,\\n      \\\"emotional_loading_score\\\": 0.0,\\n      \\\"topic_label\\\": \\\"low_risk_topic\\\",\\n      \\\"evidence_needed\\\": \\\"None\\\",\\n      \\\"confidence\\\": 0.95\\n    }\\n  ]\\n}\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":5452106700,\"load_duration\":88799000,\"prompt_eval_count\":3915,\"prompt_eval_duration\":1238850200,\"eval_count\":231,\"eval_duration\":3862901800}"
+    },
+    {
+      "attempt": 2,
+      "text": "[message.content]\n{\n  \"body_claims\": [\n    {\n      \"claim_id\": \"C15\",\n      \"claim_text\": \"Former U.S. Rep. Melissa Bean won the Democratic nomination and advances to face Republican Jennifer Davis.\",\n      \"source_span\": \"Former U.S. Rep. Melissa Bean won the Democratic nomination and advances to face Republican Jennifer Davis.\",\n      \"claim_type\": \"statistical\",\n      \"source_text\": \"Former U.S. Rep. Melissa Bean won the Democratic nomination and advances to face Republican Jennifer Davis.\",\n      \"source_entity\": \"Melissa Bean\",\n      \"attribution_label\": \"named_verifiable\",\n      \"attribution_score_raw\": 4,\n      \"attribution_score\": 1.0,\n      \"verifiability_score_raw\": 4,\n      \"verifiability_score\": 1.0,\n      \"emotional_loading_score_raw\": 0,\n      \"emotional_loading_score\": 0.0,\n      \"topic_label\": \"low_risk_topic\",\n      \"evidence_needed\": \"None\",\n      \"confidence\": 0.95\n    }\n  ]\n}"
+    }
+  ]
+}

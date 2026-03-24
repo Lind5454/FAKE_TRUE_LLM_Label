@@ -1,0 +1,15 @@
+{
+  "article_id": 19078,
+  "stage_key": "headline",
+  "attempt_count": 2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "text": "[raw.chat_response]\n{\"model\":\"qwen3:4b\",\"created_at\":\"2026-03-24T14:50:34.8712934Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"headline_contains_claim\\\": false,\\n  \\\"headline_claims\\\": [],\\n  \\\"headline_clickbait_score_raw\\\": 0,\\n  \\\"headline_clickbait_score\\\": 0.0,\\n  \\\"headline_sensationalism_score_raw\\\": 0,\\n  \\\"headline_sensationalism_score\\\": 0.0,\\n  \\\"headline_emotional_loading_score_raw\\\": 0,\\n  \\\"headline_emotional_loading_score\\\": 0.0,\\n  \\\"headline_body_alignment_score_raw\\\": 0,\\n  \\\"headline_body_alignment_score\\\": 0.0\\n}\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":3819383600,\"load_duration\":1282722700,\"prompt_eval_count\":2391,\"prompt_eval_duration\":662359400,\"eval_count\":118,\"eval_duration\":1675526200}"
+    },
+    {
+      "attempt": 2,
+      "text": "[message.content]\n{\n  \"headline_contains_claim\": false,\n  \"headline_claims\": [],\n  \"headline_clickbait_score_raw\": 0,\n  \"headline_clickbait_score\": 0.0,\n  \"headline_sensationalism_score_raw\": 0,\n  \"headline_sensationalism_score\": 0.0,\n  \"headline_emotional_loading_score_raw\": 0,\n  \"headline_emotional_loading_score\": 0.0,\n  \"headline_body_alignment_score_raw\": 0,\n  \"headline_body_alignment_score\": 0.0\n}"
+    }
+  ]
+}

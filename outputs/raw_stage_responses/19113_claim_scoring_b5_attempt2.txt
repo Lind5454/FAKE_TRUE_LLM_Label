@@ -1,0 +1,77 @@
+[thinking]
+{
+  "body_claims": [
+    {
+      "claim_id": "C33",
+      "claim_text": "At the end of 2025, Fairshake alone had $190 million in cash on hand, $131 million of which it raised in the last half of the year.",
+      "source_span": "3201-3300",
+      "claim_type": "statistical",
+      "source_text": "At the end of 2025, Fairshake alone had $190 million in cash on hand, $131 million of which it raised in the last half of the year.",
+      "source_entity": "Fairshake",
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 4,
+      "attribution_score": 1.0,
+      "verifiability_score_raw": 4,
+      "verifiability_score": 1.0,
+      "emotional_loading_score_raw": 2,
+      "emotional_loading_score": 0.5,
+      "topic_label": "elections",
+      "evidence_needed": "Open Secrets data for Fairshake's expenditures",
+      "confidence": 0.95
+    },
+    {
+      "claim_id": "C34",
+      "claim_text": "Lawmakers and activists alike are concerned about the undue influence this could have on the midterm election outcomes.",
+      "source_span": "3301-3400",
+      "claim_type": "event",
+      "source_text": "Lawmakers and activists alike are concerned about the undue influence this could have on the midterm election outcomes.",
+      "source_entity": "Lawmakers and activists",
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 4,
+      "attribution_score": 1.0,
+      "verifiability_score_raw": 4,
+      "verifiability_score": 1.0,
+      "emotional_loading_score_raw": 2,
+      "emotional_loading_score": 0.5,
+      "topic_label": "elections",
+      "evidence_needed": "Reports from Campaign Legal Center or similar organizations",
+      "confidence": 0.85
+    },
+    {
+      "claim_id": "C35",
+      "claim_text": "Senator Elizabeth Warren, a noted skeptic of the crypto industry, said that the Illinois primary would be \"the test case for whether or not they can buy whatever candidate they want for Senate in Illinois and many of the congressional seats.\"",
+      "source_span": "3401-3500",
+      "claim_type": "quotation_based",
+      "source_text": "Senator Elizabeth Warren, a noted skeptic of the crypto industry, said that the Illinois primary would be \"the test case for whether or not they can buy whatever candidate they want for Senate in Illinois and many of the congressional seats.\"",
+      "source_entity": "Senator Elizabeth Warren",
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 4,
+      "attribution_score": 1.0,
+      "verifiability_score_raw": 4,
+      "verifiability_score": 1.0,
+      "emotional_loading_score_raw": 2,
+      "emotional_loading_score": 0.5,
+      "topic_label": "elections",
+      "evidence_needed": "Official statements from Senator Warren",
+      "confidence": 0.92
+    },
+    {
+      "claim_id": "C36",
+      "claim_text": "Saurav Ghosh, the director of the Campaign Legal Center, previously told Cointelegraph, \"This kind of influence buying ultimately undermines the democratic process by marginalizing everyday Americans, ensuring that their voices and interests take a backseat to the crypto industry’s deregulatory desires.\"",
+      "source_span": "3501-3600",
+      "claim_type": "quotation_based",
+      "source_text": "Saurav Ghosh, the director of the Campaign Legal Center, previously told Cointelegraph, \"This kind of influence buying ultimately undermines the democratic process by marginalizing everyday Americans, ensuring that their voices and interests take a backseat to the crypto industry’s deregulatory desires.\"",
+      "source_entity": "Saurav Ghosh",
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 4,
+      "attribution_score": 1.0,
+      "verifiability_score_raw": 4,
+      "verifiability_score": 1.0,
+      "emotional_loading_score_raw": 2,
+      "emotional_loading_score": 0.5,
+      "topic_label": "elections",
+      "evidence_needed": "Cointelegraph reports or official statements from Saurav Ghosh",
+      "confidence": 0.90
+    }
+  ]
+}

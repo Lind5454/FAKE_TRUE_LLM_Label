@@ -1,0 +1,15 @@
+[thinking]
+{
+  "headline_contains_claim": true,
+  "headline_claims": [
+    "Crypto industry ties were a liability in Illinois primary"
+  ],
+  "headline_clickbait_score_raw": 0,
+  "headline_clickbait_score": 0.0,
+  "headline_sensationalism_score_raw": 0,
+  "headline_sensationalism_score": 0.0,
+  "headline_emotional_loading_score_raw": 0,
+  "headline_emotional_loading_score": 0.0,
+  "headline_body_alignment_score_raw": 0,
+  "headline_body_alignment_score": 0.0
+}

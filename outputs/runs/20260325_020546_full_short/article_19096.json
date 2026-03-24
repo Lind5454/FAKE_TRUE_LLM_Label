@@ -1,0 +1,658 @@
+{
+  "article_meta": {
+    "id": 19096,
+    "provider": "gnews",
+    "source": "NBC 5 Chicago",
+    "title": "MAP: How did Illinois vote in the primary election?",
+    "description": "Illinois' primary election saw a number of surprises and close races across the state.",
+    "url": "https://www.nbcchicago.com/illinois-election-2026/how-did-illinois-vote-in-the-primary-election-heres-a-map-of-the-results/3910275/",
+    "canonical_url": "https://www.nbcchicago.com/illinois-election-2026/how-did-illinois-vote-in-the-primary-election-heres-a-map-of-the-results/3910275/",
+    "published_at": "2026-03-18T21:23:53+00:00"
+  },
+  "selection_meta": {
+    "selected_for_trial": true,
+    "selection_reason": "quality=90.0, relevance=100.0, words=516, unique_terms=7",
+    "content_source_used": "content",
+    "notes": []
+  },
+  "headline_analysis": {
+    "headline_contains_claim": false,
+    "headline_claims": [],
+    "headline_clickbait_score_raw": 0.0,
+    "headline_clickbait_score": 0.0,
+    "headline_sensationalism_score_raw": 0.0,
+    "headline_sensationalism_score": 0.0,
+    "headline_emotional_loading_score_raw": 0.0,
+    "headline_emotional_loading_score": 0.0,
+    "headline_body_alignment_score_raw": 0.0,
+    "headline_body_alignment_score": 0.0
+  },
+  "body_claims": [
+    {
+      "claim_id": "C1",
+      "claim_text": "Illinois' primary election saw a number of surprises and close races across the state.",
+      "source_span": "Illinois' primary election saw a number of surprises and close races across the state.",
+      "claim_type": "statistical",
+      "source_text": "Illinois' primary election saw a number of surprises and close races across the state.",
+      "source_entity": "Illinois primary election",
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 0.9,
+      "attribution_score": 0.225,
+      "verifiability_score_raw": 0.8,
+      "verifiability_score": 0.2,
+      "emotional_loading_score_raw": 0.3,
+      "emotional_loading_score": 0.075,
+      "topic_label": "elections",
+      "evidence_needed": "No evidence needed",
+      "confidence": 0.9
+    },
+    {
+      "claim_id": "C2",
+      "claim_text": "The retirement of U.S. Sen Dick Durbin triggered a competitive campaign on the Democratic side, with the races serving as testing grounds for some of the biggest issues facing the Democratic Party.",
+      "source_span": "The retirement of U.S. Sen Dick Durbin , the Senate’s longtime No. 2 Democrat, triggered a competitive campaign on the Democratic side, with the races serving as testing grounds for some of the biggest issues facing the Democratic Party.",
+      "claim_type": "event",
+      "source_text": "The retirement of U.S. Sen Dick Durbin , the Senate’s longtime No. 2 Democrat, triggered a competitive campaign on the Democratic side, with the races serving as testing grounds for some of the biggest issues facing the Democratic Party.",
+      "source_entity": "U.S. Sen Dick Durbin",
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 0.9,
+      "attribution_score": 0.225,
+      "verifiability_score_raw": 0.7,
+      "verifiability_score": 0.175,
+      "emotional_loading_score_raw": 0.4,
+      "emotional_loading_score": 0.1,
+      "topic_label": "elections",
+      "evidence_needed": "No evidence needed",
+      "confidence": 0.8
+    },
+    {
+      "claim_id": "C3",
+      "claim_text": "Many primary winners in the Democratic stronghold are expected to win in November, shaping a new generation of leadership in the state’s congressional delegation.",
+      "source_span": "Many primary winners in the Democratic stronghold are expected to win in November, shaping a new generation of leadership in the state’s congressional delegation.",
+      "claim_type": "trend",
+      "source_text": "Many primary winners in the Democratic stronghold are expected to win in November, shaping a new generation of leadership in the state’s congressional delegation.",
+      "source_entity": "Democratic stronghold",
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 0.8,
+      "attribution_score": 0.2,
+      "verifiability_score_raw": 0.6,
+      "verifiability_score": 0.15,
+      "emotional_loading_score_raw": 0.2,
+      "emotional_loading_score": 0.05,
+      "topic_label": "elections",
+      "evidence_needed": "No evidence needed",
+      "confidence": 0.7
+    },
+    {
+      "claim_id": "C4",
+      "claim_text": "Illinois Gov. JB Pritzker, an heir to the Hyatt Hotel fortune, was unopposed in his primary.",
+      "source_span": "Illinois Gov. JB Pritzker, an heir to the Hyatt Hotel fortune, was unopposed in his primary.",
+      "claim_type": "event",
+      "source_text": "Illinois Gov. JB Pritzker, an heir to the Hyatt Hotel fortune, was unopposed in his primary.",
+      "source_entity": "Illinois Gov. JB Pritzker",
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 0.9,
+      "attribution_score": 0.225,
+      "verifiability_score_raw": 0.8,
+      "verifiability_score": 0.2,
+      "emotional_loading_score_raw": 0.1,
+      "emotional_loading_score": 0.025,
+      "topic_label": "elections",
+      "evidence_needed": "No evidence needed",
+      "confidence": 0.9
+    },
+    {
+      "claim_id": "C5",
+      "claim_text": "He is the first governor to seek a third term since the 1980s.",
+      "source_span": "He is the first governor to seek a third term since the 1980s.",
+      "claim_type": "statistical",
+      "source_text": "He is the first governor to seek a third term since the 1980s.",
+      "source_entity": "Illinois governor",
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 0.9,
+      "attribution_score": 0.225,
+      "verifiability_score_raw": 0.7,
+      "verifiability_score": 0.175,
+      "emotional_loading_score_raw": 0.3,
+      "emotional_loading_score": 0.075,
+      "topic_label": "elections",
+      "evidence_needed": "No evidence needed",
+      "confidence": 0.8
+    },
+    {
+      "claim_id": "C6",
+      "claim_text": "The bigger question sat on the Republican side, where candidate Darren Bailey, a former state senator whom Pritzker handily defeated in 2022, won his chance at a repeat.",
+      "source_span": "The bigger question sat on the Republican side, where candidate Darren Bailey, a former state senator whom Pritzker handily defeated in 2022, won his chance at a repeat.",
+      "claim_type": "event",
+      "source_text": "The bigger question sat on the Republican side, where candidate Darren Bailey, a former state senator whom Pritzker handily defeated in 2022, won his chance at a repeat.",
+      "source_entity": "Darren Bailey",
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 0.9,
+      "attribution_score": 0.225,
+      "verifiability_score_raw": 0.8,
+      "verifiability_score": 0.2,
+      "emotional_loading_score_raw": 0.2,
+      "emotional_loading_score": 0.05,
+      "topic_label": "elections",
+      "evidence_needed": "No evidence needed",
+      "confidence": 0.8
+    },
+    {
+      "claim_id": "C7",
+      "claim_text": "Bailey, who bested three other Republicans vying for the nomination, said he did things differently this time, including focusing more on Chicago voters.",
+      "source_span": "Bailey, who bested three other Republicans vying for the nomination, said he did things differently this time, including focusing more on Chicago voters.",
+      "claim_type": "statistical",
+      "source_text": null,
+      "source_entity": null,
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 0.9,
+      "attribution_score": 0.225,
+      "verifiability_score_raw": 0.8,
+      "verifiability_score": 0.2,
+      "emotional_loading_score_raw": 0.3,
+      "emotional_loading_score": 0.075,
+      "topic_label": "elections",
+      "evidence_needed": "none",
+      "confidence": 0.9
+    },
+    {
+      "claim_id": "C8",
+      "claim_text": "Illinois Lt. Gov. Juliana Stratton won Tuesday's Democratic primary for U.S. Senate, edging out two sitting members of the U.S. House to advance to a November general election against Republican nominee Don Tracy, the former state party chair.",
+      "source_span": "Illinois Lt. Gov. Juliana Stratton won Tuesday's Democratic primary for U.S. Senate, edging out two sitting members of the U.S. House to advance to a November general election against Republican nominee Don Tracy, the former state party chair.",
+      "claim_type": "event",
+      "source_text": null,
+      "source_entity": null,
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 0.9,
+      "attribution_score": 0.225,
+      "verifiability_score_raw": 0.8,
+      "verifiability_score": 0.2,
+      "emotional_loading_score_raw": 0.2,
+      "emotional_loading_score": 0.05,
+      "topic_label": "elections",
+      "evidence_needed": "none",
+      "confidence": 0.9
+    },
+    {
+      "claim_id": "C9",
+      "claim_text": "Stratton lagged in fundraising but had the powerful backing of Illinois Gov. JB Pritzker, who campaigned with her around the state.",
+      "source_span": "Stratton lagged in fundraising but had the powerful backing of Illinois Gov. JB Pritzker, who campaigned with her around the state.",
+      "claim_type": "character_judgment_with_factual_basis",
+      "source_text": null,
+      "source_entity": null,
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 0.8,
+      "attribution_score": 0.2,
+      "verifiability_score_raw": 0.7,
+      "verifiability_score": 0.175,
+      "emotional_loading_score_raw": 0.4,
+      "emotional_loading_score": 0.1,
+      "topic_label": "elections",
+      "evidence_needed": "none",
+      "confidence": 0.8
+    },
+    {
+      "claim_id": "C10",
+      "claim_text": "The race featured 10 Democrats, including her closest challengers Reps. Raja Krishnamoorthi and Robin Kelly.",
+      "source_span": "The race featured 10 Democrats, including her closest challengers Reps. Raja Krishnamoorthi and Robin Kelly.",
+      "claim_type": "statistical",
+      "source_text": null,
+      "source_entity": null,
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 0.8,
+      "attribution_score": 0.2,
+      "verifiability_score_raw": 0.7,
+      "verifiability_score": 0.175,
+      "emotional_loading_score_raw": 0.2,
+      "emotional_loading_score": 0.05,
+      "topic_label": "elections",
+      "evidence_needed": "none",
+      "confidence": 0.8
+    },
+    {
+      "claim_id": "C11",
+      "claim_text": "Dozens of candidates ran for five open seats in the Chicago area.",
+      "source_span": "Dozens of candidates ran for five open seats in the Chicago area.",
+      "claim_type": "statistical",
+      "source_text": null,
+      "source_entity": null,
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 0.8,
+      "attribution_score": 0.2,
+      "verifiability_score_raw": 0.7,
+      "verifiability_score": 0.175,
+      "emotional_loading_score_raw": 0.1,
+      "emotional_loading_score": 0.025,
+      "topic_label": "elections",
+      "evidence_needed": "none",
+      "confidence": 0.8
+    },
+    {
+      "claim_id": "C12",
+      "claim_text": "In Kelly’s 2nd district, which spans parts of the South Side and suburbs and dips into the central Illinois farmlands, Cook County Commissioner Donna Miller emerged as the winner of a crowded Democratic field that included former U.S. Rep. Jesse Jackson Jr., son of the late civil rights leader.",
+      "source_span": "In Kelly’s 2nd district, which spans parts of the South Side and suburbs and dips into the central Illinois farmlands, Cook County Commissioner Donna Miller emerged as the winner of a crowded Democratic field that included former U.S. Rep. Jesse Jackson Jr., son of the late civil rights leader.",
+      "claim_type": "event",
+      "source_text": null,
+      "source_entity": null,
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 0.9,
+      "attribution_score": 0.225,
+      "verifiability_score_raw": 0.8,
+      "verifiability_score": 0.2,
+      "emotional_loading_score_raw": 0.2,
+      "emotional_loading_score": 0.05,
+      "topic_label": "elections",
+      "evidence_needed": "none",
+      "confidence": 0.9
+    },
+    {
+      "claim_id": "C13",
+      "claim_text": "Miller will face off in November against Republican Michael Noack, who was unopposed.",
+      "source_span": "Miller will face off in November against Republican Michael Noack, who was unopposed.",
+      "claim_type": "event",
+      "source_text": "Miller will face off in November against Republican Michael Noack, who was unopposed.",
+      "source_entity": "Michael Noack",
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 1.0,
+      "attribution_score": 0.25,
+      "verifiability_score_raw": 1.0,
+      "verifiability_score": 0.25,
+      "emotional_loading_score_raw": 0.0,
+      "emotional_loading_score": 0.0,
+      "topic_label": "elections",
+      "evidence_needed": "none",
+      "confidence": 1.0
+    },
+    {
+      "claim_id": "C14",
+      "claim_text": "The open seat in Krishnamoorthi’s suburban 8th District attracted eight Democrats and four Republicans.",
+      "source_span": "The open seat in Krishnamoorthi’s suburban 8th District attracted eight Democrats and four Republicans.",
+      "claim_type": "event",
+      "source_text": "The open seat in Krishnamoorthi’s suburban 8th District attracted eight Democrats and four Republicans.",
+      "source_entity": "Krishnamoorthi",
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 1.0,
+      "attribution_score": 0.25,
+      "verifiability_score_raw": 1.0,
+      "verifiability_score": 0.25,
+      "emotional_loading_score_raw": 0.0,
+      "emotional_loading_score": 0.0,
+      "topic_label": "elections",
+      "evidence_needed": "none",
+      "confidence": 1.0
+    },
+    {
+      "claim_id": "C15",
+      "claim_text": "Former U.S. Rep. Melissa Bean won the Democratic nomination and advances to face Republican Jennifer Davis.",
+      "source_span": "Former U.S. Rep. Melissa Bean won the Democratic nomination and advances to face Republican Jennifer Davis.",
+      "claim_type": "event",
+      "source_text": "Former U.S. Rep. Melissa Bean won the Democratic nomination and advances to face Republican Jennifer Davis.",
+      "source_entity": "Melissa Bean",
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 1.0,
+      "attribution_score": 0.25,
+      "verifiability_score_raw": 1.0,
+      "verifiability_score": 0.25,
+      "emotional_loading_score_raw": 0.0,
+      "emotional_loading_score": 0.0,
+      "topic_label": "elections",
+      "evidence_needed": "none",
+      "confidence": 1.0
+    },
+    {
+      "claim_id": "C16",
+      "claim_text": "Two other House members are retiring after long careers.",
+      "source_span": "Two other House members are retiring after long careers.",
+      "claim_type": "event",
+      "source_text": "Two other House members are retiring after long careers.",
+      "source_entity": "House members",
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 1.0,
+      "attribution_score": 0.25,
+      "verifiability_score_raw": 1.0,
+      "verifiability_score": 0.25,
+      "emotional_loading_score_raw": 0.0,
+      "emotional_loading_score": 0.0,
+      "topic_label": "elections",
+      "evidence_needed": "none",
+      "confidence": 1.0
+    },
+    {
+      "claim_id": "C17",
+      "claim_text": "The 7th District of Rep. Danny Davis, who was first elected in 1996, covers parts of downtown, the West Side and suburbs.",
+      "source_span": "The 7th District of Rep. Danny Davis, who was first elected in 1996, covers parts of downtown, the West Side and suburbs.",
+      "claim_type": "event",
+      "source_text": "The 7th District of Rep. Danny Davis, who was first elected in 1996, covers parts of downtown, the West Side and suburbs.",
+      "source_entity": "Danny Davis",
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 1.0,
+      "attribution_score": 0.25,
+      "verifiability_score_raw": 1.0,
+      "verifiability_score": 0.25,
+      "emotional_loading_score_raw": 0.0,
+      "emotional_loading_score": 0.0,
+      "topic_label": "elections",
+      "evidence_needed": "none",
+      "confidence": 1.0
+    },
+    {
+      "claim_id": "C18",
+      "claim_text": "The candidate he endorsed, state Rep. La Shawn Ford won the nomination over a pool of candidates that included Chicago City Treasurer Melissa Conyears-Ervin.",
+      "source_span": "The candidate he endorsed, state Rep. La Shawn Ford won the nomination over a pool of candidates that included Chicago City Treasurer Melissa Conyears-Ervin.",
+      "claim_type": "event",
+      "source_text": "The candidate he endorsed, state Rep. La Shawn Ford won the nomination over a pool of candidates that included Chicago City Treasurer Melissa Conyears-Ervin.",
+      "source_entity": "La Shawn Ford",
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 1.0,
+      "attribution_score": 0.25,
+      "verifiability_score_raw": 1.0,
+      "verifiability_score": 0.25,
+      "emotional_loading_score_raw": 0.0,
+      "emotional_loading_score": 0.0,
+      "topic_label": "elections",
+      "evidence_needed": "none",
+      "confidence": 1.0
+    },
+    {
+      "claim_id": "C19",
+      "claim_text": "Chad Koppie won for the GOP.",
+      "source_span": "Chad Koppie won for the GOP.",
+      "claim_type": "event",
+      "source_text": "Chad Koppie won for the GOP.",
+      "source_entity": "Chad Koppie",
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 4.0,
+      "attribution_score": 1.0,
+      "verifiability_score_raw": 4.0,
+      "verifiability_score": 1.0,
+      "emotional_loading_score_raw": 0.0,
+      "emotional_loading_score": 0.0,
+      "topic_label": "low_risk_topic",
+      "evidence_needed": "None",
+      "confidence": 0.95
+    },
+    {
+      "claim_id": "C20",
+      "claim_text": "The primary for Schakowsky's 9th District seat was the most crowded.",
+      "source_span": "The primary for Schakowsky's 9th District seat was the most crowded.",
+      "claim_type": "event",
+      "source_text": "The primary for Schakowsky's 9th District seat was the most crowded.",
+      "source_entity": "Schakowsky's 9th District seat",
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 4.0,
+      "attribution_score": 1.0,
+      "verifiability_score_raw": 4.0,
+      "verifiability_score": 1.0,
+      "emotional_loading_score_raw": 0.0,
+      "emotional_loading_score": 0.0,
+      "topic_label": "low_risk_topic",
+      "evidence_needed": "None",
+      "confidence": 0.95
+    },
+    {
+      "claim_id": "C21",
+      "claim_text": "Among the 15 Democrats, Evanston Mayor Daniel Biss edged out digital creator Kat Abughazaleh and state Sen. Laura Fine, who was also backed by AIPAC.",
+      "source_span": "Among the 15 Democrats, Evanston Mayor Daniel Biss edged out digital creator Kat Abughazaleh and state Sen. Laura Fine, who was also backed by AIPAC.",
+      "claim_type": "event",
+      "source_text": "Among the 15 Democrats, Evanston Mayor Daniel Biss edged out digital creator Kat Abughazaleh and state Sen. Laura Fine, who was also backed by AIPAC.",
+      "source_entity": "Evanston Mayor Daniel Biss",
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 4.0,
+      "attribution_score": 1.0,
+      "verifiability_score_raw": 4.0,
+      "verifiability_score": 1.0,
+      "emotional_loading_score_raw": 0.0,
+      "emotional_loading_score": 0.0,
+      "topic_label": "low_risk_topic",
+      "evidence_needed": "None",
+      "confidence": 0.95
+    },
+    {
+      "claim_id": "C22",
+      "claim_text": "Republican John Elleson won the party's nomination.",
+      "source_span": "Republican John Elleson won the party's nomination.",
+      "claim_type": "event",
+      "source_text": "Republican John Elleson won the party's nomination.",
+      "source_entity": "John Elleson",
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 4.0,
+      "attribution_score": 1.0,
+      "verifiability_score_raw": 4.0,
+      "verifiability_score": 1.0,
+      "emotional_loading_score_raw": 0.0,
+      "emotional_loading_score": 0.0,
+      "topic_label": "low_risk_topic",
+      "evidence_needed": "None",
+      "confidence": 0.95
+    }
+  ],
+  "article_level_analysis": {
+    "word_count": 516,
+    "sentence_count": 43,
+    "sentences_containing_claims": 16,
+    "claim_count": 22,
+    "claims_per_100_words": 4.2636,
+    "claim_sentence_ratio": 0.3721,
+    "claim_density_score": 1.0,
+    "sentiment_emotion_components_raw": {
+      "emotional_intensity_raw": 0.0,
+      "inflammatory_language_raw": 0.0,
+      "fear_outrage_raw": 0.0,
+      "loaded_modifiers_raw": 0.0
+    },
+    "sentiment_emotion_score_raw": 0.0,
+    "sentiment_emotion_score": 0.0,
+    "linguistic_feature_components_raw": {
+      "sensationalism_raw": 0.0,
+      "hedging_misuse_raw": 0.0,
+      "clickbait_patterns_raw": 0.0,
+      "oversimplification_raw": 0.0
+    },
+    "linguistic_feature_score_raw": 0.0,
+    "linguistic_feature_score": 0.0,
+    "topic_sensitivity_score_raw": 0.0,
+    "topic_sensitivity_score": 0.0,
+    "source_attribution_score_raw": 1.4727,
+    "source_attribution_score": 0.3682,
+    "risk_score": 0.3079,
+    "verification_priority_score": 0.5079,
+    "topic_primary_label": null
+  },
+  "execution_meta": {
+    "model": "qwen3:4b",
+    "mode": "full-short",
+    "stages_run": [
+      "headline",
+      "body_extraction",
+      "claim_scoring",
+      "article_scoring"
+    ],
+    "parse_warnings": [],
+    "model_warnings": [
+      "claim_scoring_b1_retry executed due invalid/missing fields",
+      "claim_scoring_b2_retry executed due invalid/missing fields",
+      "claim_scoring_b3_retry executed due invalid/missing fields",
+      "claim_scoring_b4_retry executed due invalid/missing fields",
+      "emotional_intensity_raw missing/out of range; corrected to 0.0",
+      "inflammatory_language_raw missing/out of range; corrected to 0.0",
+      "fear_outrage_raw missing/out of range; corrected to 0.0",
+      "loaded_modifiers_raw missing/out of range; corrected to 0.0",
+      "sensationalism_raw missing/out of range; corrected to 0.0",
+      "hedging_misuse_raw missing/out of range; corrected to 0.0",
+      "clickbait_patterns_raw missing/out of range; corrected to 0.0",
+      "oversimplification_raw missing/out of range; corrected to 0.0",
+      "topic_sensitivity_score_raw missing/out of range; corrected to 0.0"
+    ],
+    "claim_scoring_issue_breakdown": {
+      "missing_fields": {
+        "count": 144,
+        "examples": [
+          {
+            "claim_id": "C1",
+            "field": "attribution_label",
+            "value_or_reason": ""
+          },
+          {
+            "claim_id": "C1",
+            "field": "attribution_score_raw",
+            "value_or_reason": ""
+          },
+          {
+            "claim_id": "C1",
+            "field": "claim_type",
+            "value_or_reason": ""
+          },
+          {
+            "claim_id": "C1",
+            "field": "confidence",
+            "value_or_reason": ""
+          },
+          {
+            "claim_id": "C1",
+            "field": "emotional_loading_score_raw",
+            "value_or_reason": ""
+          },
+          {
+            "claim_id": "C1",
+            "field": "evidence_needed",
+            "value_or_reason": ""
+          },
+          {
+            "claim_id": "C1",
+            "field": "topic_label",
+            "value_or_reason": ""
+          },
+          {
+            "claim_id": "C1",
+            "field": "verifiability_score_raw",
+            "value_or_reason": ""
+          },
+          {
+            "claim_id": "C10",
+            "field": "attribution_label",
+            "value_or_reason": ""
+          },
+          {
+            "claim_id": "C10",
+            "field": "attribution_score_raw",
+            "value_or_reason": ""
+          },
+          {
+            "claim_id": "C10",
+            "field": "claim_type",
+            "value_or_reason": ""
+          },
+          {
+            "claim_id": "C10",
+            "field": "confidence",
+            "value_or_reason": ""
+          },
+          {
+            "claim_id": "C10",
+            "field": "emotional_loading_score_raw",
+            "value_or_reason": ""
+          },
+          {
+            "claim_id": "C10",
+            "field": "evidence_needed",
+            "value_or_reason": ""
+          },
+          {
+            "claim_id": "C10",
+            "field": "topic_label",
+            "value_or_reason": ""
+          },
+          {
+            "claim_id": "C10",
+            "field": "verifiability_score_raw",
+            "value_or_reason": ""
+          },
+          {
+            "claim_id": "C11",
+            "field": "attribution_label",
+            "value_or_reason": ""
+          },
+          {
+            "claim_id": "C11",
+            "field": "attribution_score_raw",
+            "value_or_reason": ""
+          },
+          {
+            "claim_id": "C11",
+            "field": "claim_type",
+            "value_or_reason": ""
+          },
+          {
+            "claim_id": "C11",
+            "field": "confidence",
+            "value_or_reason": ""
+          }
+        ]
+      },
+      "invalid_labels": {
+        "count": 4,
+        "examples": [
+          {
+            "claim_id": "C19",
+            "field": "attribution_label",
+            "value_or_reason": "clearly named and verifiable"
+          },
+          {
+            "claim_id": "C20",
+            "field": "attribution_label",
+            "value_or_reason": "clearly named and verifiable"
+          },
+          {
+            "claim_id": "C21",
+            "field": "attribution_label",
+            "value_or_reason": "clearly named and verifiable"
+          },
+          {
+            "claim_id": "C22",
+            "field": "attribution_label",
+            "value_or_reason": "clearly named and verifiable"
+          }
+        ]
+      },
+      "out_of_range_scores": {
+        "count": 0,
+        "examples": []
+      }
+    },
+    "raw_response_files": {
+      "headline": [
+        "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_020546_full_short\\raw_stage_responses\\article_19096\\stage_a_headline.json"
+      ],
+      "body_extraction": [
+        "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_020546_full_short\\raw_stage_responses\\article_19096\\stage_b_claims.json"
+      ],
+      "claim_scoring_b1": [
+        "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_020546_full_short\\raw_stage_responses\\article_19096\\stage_c_claim_scoring_batch_1.json"
+      ],
+      "claim_scoring_b1_retry": [
+        "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_020546_full_short\\raw_stage_responses\\article_19096\\stage_c_claim_scoring_batch_1_retry.json"
+      ],
+      "claim_scoring_b2": [
+        "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_020546_full_short\\raw_stage_responses\\article_19096\\stage_c_claim_scoring_batch_2.json"
+      ],
+      "claim_scoring_b2_retry": [
+        "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_020546_full_short\\raw_stage_responses\\article_19096\\stage_c_claim_scoring_batch_2_retry.json"
+      ],
+      "claim_scoring_b3": [
+        "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_020546_full_short\\raw_stage_responses\\article_19096\\stage_c_claim_scoring_batch_3.json"
+      ],
+      "claim_scoring_b3_retry": [
+        "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_020546_full_short\\raw_stage_responses\\article_19096\\stage_c_claim_scoring_batch_3_retry.json"
+      ],
+      "claim_scoring_b4": [
+        "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_020546_full_short\\raw_stage_responses\\article_19096\\stage_c_claim_scoring_batch_4.json"
+      ],
+      "claim_scoring_b4_retry": [
+        "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_020546_full_short\\raw_stage_responses\\article_19096\\stage_c_claim_scoring_batch_4_retry.json"
+      ],
+      "article_scoring": [
+        "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_020546_full_short\\raw_stage_responses\\article_19096\\stage_d_article_level.json"
+      ]
+    },
+    "completion_status": "complete"
+  }
+}

@@ -1,0 +1,23 @@
+[thinking]
+{
+  "body_claims": [
+    {
+      "claim_id": "C7",
+      "claim_text": "But as state chairman, I learned how to raise money. I've been doing that for 20 years for a lot of Republican candidates, and there are a lot of good Republicans with resources in Chicago and Illinois.",
+      "source_span": "But as state chairman, I learned how to raise money. I've been doing that for 20 years for a lot of Republican candidates, and there are a lot of good Republicans with resources in Chicago and Illinois.",
+      "claim_type": "quotation_based",
+      "source_text": "I've been doing that for 20 years for a lot of Republican candidates, and there are a lot of good Republicans with resources in Chicago and Illinois.",
+      "source_entity": "Don Tracy",
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 4,
+      "attribution_score": 1.0,
+      "verifiability_score_raw": 3,
+      "verifiability_score": 0.75,
+      "emotional_loading_score_raw": 1,
+      "emotional_loading_score": 0.25,
+      "topic_label": "elections",
+      "evidence_needed": "No evidence needed",
+      "confidence": 0.95
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+[thinking]
+{
+  "body_claims": [
+    {
+      "claim_id": "C1",
+      "claim_text": "Ties to the crypto industry became a vector for attack in a recent Democratic primary election in the state of Illinois.",
+      "source_span": "0-100"
+    },
+    {
+      "claim_id": "C2",
+      "claim_text": "Not all voters are sold on crypto, and in Illinois, the crypto industry lobby failed to secure a victory, despite spending millions.",
+      "source_span": "101-200"
+    },
+    {
+      "claim_id": "C3",
+      "claim_text": "On Tuesday, Illinois Lieutenant Governor Juliana Stratton won a primary election for a rare open US Senate seat in her state.",
+      "source_span": "201-300"
+    },
+    {
+      "claim_id": "C4",
+      "claim_text": "She is expected to win in the general election and take the seat of retiring Democratic Senator Dick Durbin.",
+      "source_span": "301-400"
+    },
+    {
+      "claim_id": "C5",
+      "claim_text": "In the primary, she won over two other candidates, Representative Raja Krishnamoorthi, who currently represents Illinois’ 8th Congressional district, and Representative Robin Kelly from Illinois’ 2nd.",
+      "source_span": "401-500"
+    },
+    {
+      "claim_id": "C6",
+      "claim_text": "The crypto lobby spent millions on ads supporting Krishnamoorthi.",
+      "source_span": "501-600"
+    },
+    {
+      "claim_id": "C7",
+      "claim_text": "But ties to the industry may have been more of a liability among progressive voters.",
+      "source_span": "601-700"
+    },
+    {
+      "claim_id": "C8",
+      "claim_text": "In the months leading up to the election, Stratton ran on a progressive platform to oppose US President Donald Trump and, according to the Chicago Sun-Times, was the only candidate to openly oppose Immigration and Customs Enforcement (ICE).",
+      "source_span": "701-800"
+    },
+    {
+      "claim_id": "C9",
+      "claim_text": "She also supported a higher minimum wage than Krishnamoorthi or Kelly.",
+      "source_span": "801-900"
+    },
+    {
+      "claim_id": "C10",
+      "claim_text": "As the primary race got closer, political action committees (PACs), notably Fairshake and Protect Progress, began to pour millions of dollars into the election.",
+      "source_span": "901-1000"
+    },
+    {
+      "claim_id": "C11",
+      "claim_text": "Their motivations were clear. Ensuring that the industry has another crypto-friendly senator could be crucial as the Senate continues to work on the CLARITY Act.",
+      "source_span": "1001-1100"
+    },
+    {
+      "claim_id": "C12",
+      "claim_text": "Krishnamoorthi was a strong supporter of the GENIUS Act, which provided favorable regulations for stablecoins.",
+      "source_span": "1101-1200"
+    },
+    {
+      "claim_id": "C13",
+      "claim_text": "He also voted for the CLARITY Act and the Financial Innovation and Technology for the 21st Century Act.",
+      "source_span": "1201-1300"
+    },
+    {
+      "claim_id": "C14",
+      "claim_text": "This earned him an “A” rating with Stand With Crypto, a cryptocurrency advocacy organization tracking legislative records and attitudes.",
+      "source_span": "1301-1400"
+    },
+    {
+      "claim_id": "C15",
+      "claim_text": "Stratton’s campaign drew particular attention to the crypto dollars in the final weeks of the election.",
+      "source_span": "1401-1500"
+    },
+    {
+      "claim_id": "C16",
+      "claim_text": "The Chicago Sun-Times estimated that Fairshake spent over $8 million.",
+      "source_span": "1501-1600"
+    },
+    {
+      "claim_id": "C17",
+      "claim_text": "In a March 3 video posted to X, Stratton said that Krishnamoorthi was “relying on his Trump-aligned allies” to tear her down with millions of dollars in attack ads.",
+      "source_span": "1601-1700"
+    },
+    {
+      "claim_id": "C18",
+      "claim_text": "“His MAGA-backed crypto bros are dumping $7 million into this race to try to stop me. Illinoisans aren't buying it,” she wrote.",
+      "source_span": "1701-1800"
+    },
+    {
+      "claim_id": "C19",
+      "claim_text": "The connection of crypto with Trump and Republicans more broadly is understandable.",
+      "source_span": "1801-1900"
+    },
+    {
+      "claim_id": "C20",
+      "claim_text": "Marc Andreessen, one of the founders and major donors to Fairshake, has previously expressed his support for Trump, and said he’d be voting for him in 2024.",
+      "source_span": "1901-2000"
+    },
+    {
+      "claim_id": "C21",
+      "claim_text": "Trump and his family members are themselves part of crypto investment schemes.",
+      "source_span": "2001-2100"
+    },
+    {
+      "claim_id": "C22",
+      "claim_text": "And the money doesn’t lie. Fairshake is technically non-partisan, but it has spent more in support of Republican candidates.",
+      "source_span": "2101-2200"
+    },
+    {
+      "claim_id": "C23",
+      "claim_text": "According to Open Secrets, some 62% of its expenditures support Republicans and oppose Democrats, while 37% of its expenditures support Democrats and oppose Republicans.",
+      "source_span": "2201-2300"
+    },
+    {
+      "claim_id": "C24",
+      "claim_text": "This didn’t appear to sit well with voters, nor with other officials representing Illinois.",
+      "source_span": "2301-2400"
+    },
+    {
+      "claim_id": "C25",
+      "claim_text": "Senator Tammy Duckworth claimed that Krishnamoorthi could be \"compromised\" by industry interests, an idea the representative denied.",
+      "source_span": "2401-2500"
+    },
+    {
+      "claim_id": "C26",
+      "claim_text": "A 2025 poll found that Illinois voters held largely favorable opinions about cryptocurrencies, but many also supported restrictions.",
+      "source_span": "2501-2600"
+    },
+    {
+      "claim_id": "C27",
+      "claim_text": "Some 47% of Democratic voters would support \"policies restricting the growth of cryptocurrency and blockchain technology.\"",
+      "source_span": "2601-2700"
+    },
+    {
+      "claim_id": "C28",
+      "claim_text": "Overall, 36% of Illinois voters \"would be more likely to support elected officials who support restrictions on cryptocurrency and blockchain technology.\"",
+      "source_span": "2701-2800"
+    },
+    {
+      "claim_id": "C29",
+      "claim_text": "Some election observers pointed out that Stratton had taken significant donations from current Illinois Governor JB Pritzker.",
+      "source_span": "2801-2900"
+    },
+    {
+      "claim_id": "C30",
+      "claim_text": "But one Chicago voter told The Washington Post, \"How many billionaires are supporting Raja?\"",
+      "source_span": "2901-3000"
+    },
+    {
+      "claim_id": "C31",
+      "claim_text": "The governor, by contrast, was \"supporting his own lieutenant governor. That’s a non-issue for me. He should be doing it.\"",
+      "source_span": "3001-3100"
+    },
+    {
+      "claim_id": "C32",
+      "claim_text": "The Illinois primary is just one of many races in which the crypto industry will spend money on ads and other support materials this year.",
+      "source_span": "3101-3200"
+    },
+    {
+      "claim_id": "C33",
+      "claim_text": "At the end of 2025, Fairshake alone had $190 million in cash on hand, $131 million of which it raised in the last half of the year.",
+      "source_span": "3201-3300"
+    },
+    {
+      "claim_id": "C34",
+      "claim_text": "Lawmakers and activists alike are concerned about the undue influence this could have on the midterm election outcomes.",
+      "source_span": "3301-3400"
+    },
+    {
+      "claim_id": "C35",
+      "claim_text": "Senator Elizabeth Warren, a noted skeptic of the crypto industry, said that the Illinois primary would be \"the test case for whether or not they can buy whatever candidate they want for Senate in Illinois and many of the congressional seats.\"",
+      "source_span": "3401-3500"
+    },
+    {
+      "claim_id": "C36",
+      "claim_text": "Saurav Ghosh, the director of the Campaign Legal Center, previously told Cointelegraph, \"This kind of influence buying ultimately undermines the democratic process by marginalizing everyday Americans, ensuring that their voices and interests take a backseat to the crypto industry’s deregulatory desires.\"",
+      "source_span": "3501-3600"
+    }
+  ]
+}

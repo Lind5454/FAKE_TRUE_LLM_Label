@@ -1,0 +1,13 @@
+[thinking]
+{
+  "emotional_intensity_raw": 0,
+  "inflammatory_language_raw": 0,
+  "fear_outrage_raw": 0,
+  "loaded_modifiers_raw": 0,
+  "sensationalism_raw": 0,
+  "hedging_misuse_raw": 0,
+  "clickbait_patterns_raw": 0,
+  "oversimplification_raw": 0,
+  "topic_sensitivity_score_raw": 0,
+  "topic_primary_label": "string"
+}

@@ -1,0 +1,15 @@
+{
+  "article_id": 19096,
+  "stage_key": "claim_scoring_b4_single_C21",
+  "attempt_count": 2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "text": "[raw.chat_response]\n{\"model\":\"qwen3:4b\",\"created_at\":\"2026-03-24T15:25:19.6538627Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"body_claims\\\": [\\n    {\\n      \\\"claim_id\\\": \\\"C21\\\",\\n      \\\"claim_text\\\": \\\"Among the 15 Democrats, Evanston Mayor Daniel Biss edged out digital creator Kat Abughazaleh and state Sen. Laura Fine, who was also backed by AIPAC.\\\",\\n      \\\"source_span\\\": \\\"Among the 15 Democrats, Evanston Mayor Daniel Biss edged out digital creator Kat Abughazaleh and state Sen. Laura Fine, who was also backed by AIPAC.\\\",\\n      \\\"claim_type\\\": \\\"other\\\",\\n      \\\"source_text\\\": \\\"state Sen. Laura Fine, who was also backed by AIPAC\\\",\\n      \\\"source_entity\\\": \\\"Laura Fine\\\",\\n      \\\"attribution_label\\\": \\\"4\\\",\\n      \\\"attribution_score_raw\\\": 4,\\n      \\\"attribution_score\\\": 1.0,\\n      \\\"verifiability_score_raw\\\": 3,\\n      \\\"verifiability_score\\\": 0.75,\\n      \\\"emotional_loading_score_raw\\\": 0,\\n      \\\"emotional_loading_score\\\": 0.0,\\n      \\\"topic_label\\\": \\\"low_risk_topic\\\",\\n      \\\"evidence_needed\\\": \\\"Illinois State Senate records, AIPAC membership data\\\",\\n      \\\"confidence\\\": 0.95\\n    }\\n  ]\\n}\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":6215188000,\"load_duration\":76400400,\"prompt_eval_count\":3955,\"prompt_eval_duration\":1299259000,\"eval_count\":273,\"eval_duration\":4591564900}"
+    },
+    {
+      "attempt": 2,
+      "text": "[message.content]\n{\n  \"body_claims\": [\n    {\n      \"claim_id\": \"C21\",\n      \"claim_text\": \"Among the 15 Democrats, Evanston Mayor Daniel Biss edged out digital creator Kat Abughazaleh and state Sen. Laura Fine, who was also backed by AIPAC.\",\n      \"source_span\": \"Among the 15 Democrats, Evanston Mayor Daniel Biss edged out digital creator Kat Abughazaleh and state Sen. Laura Fine, who was also backed by AIPAC.\",\n      \"claim_type\": \"other\",\n      \"source_text\": \"state Sen. Laura Fine, who was also backed by AIPAC\",\n      \"source_entity\": \"Laura Fine\",\n      \"attribution_label\": \"4\",\n      \"attribution_score_raw\": 4,\n      \"attribution_score\": 1.0,\n      \"verifiability_score_raw\": 3,\n      \"verifiability_score\": 0.75,\n      \"emotional_loading_score_raw\": 0,\n      \"emotional_loading_score\": 0.0,\n      \"topic_label\": \"low_risk_topic\",\n      \"evidence_needed\": \"Illinois State Senate records, AIPAC membership data\",\n      \"confidence\": 0.95\n    }\n  ]\n}"
+    }
+  ]
+}

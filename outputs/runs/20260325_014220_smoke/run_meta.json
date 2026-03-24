@@ -1,0 +1,9 @@
+{
+  "mode": "smoke",
+  "started_at": "2026-03-24T14:42:20.914810+00:00",
+  "finished_at": "2026-03-24T14:42:26.669164+00:00",
+  "model": "qwen3:4b",
+  "number_of_selected_articles": 1,
+  "number_of_completed_articles": 1,
+  "output_dir": "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_014220_smoke"
+}

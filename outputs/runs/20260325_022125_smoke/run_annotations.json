@@ -1,0 +1,785 @@
+{
+  "run_mode": "smoke",
+  "criteria_source_file": "CLAIM_ANALYSIS_CRITERIA.md",
+  "model_requested": "qwen3:4b",
+  "model_used": "qwen3:4b",
+  "run_timestamp_utc": "2026-03-24T15:21:30.833344+00:00",
+  "selected_article_ids": [
+    19078
+  ],
+  "skip_reason_counts": {
+    "body too short for full claim analysis": 586,
+    "body quality too low or noisy": 445,
+    "weak election/politics relevance": 860,
+    "insufficient election signal in title/body text": 806,
+    "lower analyzability rank for trial subset": 439,
+    "likely liveblog style, may be unstable for 4B trial": 9
+  },
+  "skipped_examples": [
+    {
+      "id": 19053,
+      "title": "Elizabeth Warren endorses Graham Platner in Maine senate race - WBUR",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19054,
+      "title": "Results of Libraries on the Ballot in Illinois - EveryLibrary",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19055,
+      "title": "Immigration bill dies; Gender-affirming surgery for minors makes the ballot; Bears Ears resource management plan under threat - KGNU",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19056,
+      "title": "Move back to directly elected Palm Springs mayor could be on ballot - The Desert Sun",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19057,
+      "title": "Warren endorses Platner in Maine Senate race - The Hill",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19058,
+      "title": "Lawmakers weigh starter home ballot question - Massachusetts Lawyers Weekly",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19059,
+      "title": "The process to fill seat, ballot spot after death of N.C. Rep. Mike Clampitt - WLOS",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 35.78
+    },
+    {
+      "id": 19060,
+      "title": "Howard-Suamico School District puts referendums on April ballot - Spectrum News",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19061,
+      "title": "Maine U.S. Senate Election 2026: Latest Polls - The New York Times",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 59.34
+    },
+    {
+      "id": 19062,
+      "title": "Illinois U.S. Senate Election 2026: Latest Polls - The New York Times",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 59.34
+    },
+    {
+      "id": 19063,
+      "title": "How the SAVE Act and Pending State Legislation Could Impact Voting in Tennessee - Nashville Banner",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19064,
+      "title": "Voter guide: Two Hickman Mills ballot questions could help reduce budget deficit - thebeaconnews.org",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19065,
+      "title": "North Carolina U.S. Senate Election 2026: Latest Polls - The New York Times",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 59.34
+    },
+    {
+      "id": 19066,
+      "title": "Elizabeth Warren endorses Zach Wahls in Iowa's US Senate primary race - The Des Moines Register",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 46.06
+    },
+    {
+      "id": 19067,
+      "title": "Ohio U.S. Senate Election 2026: Latest Polls - The New York Times",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 59.34
+    },
+    {
+      "id": 19068,
+      "title": "Campaign challenging Ohio’s intoxicating hemp regulations fails, won’t get on fall ballot - Cleveland.com",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 46.06
+    },
+    {
+      "id": 19069,
+      "title": "Texas U.S. Senate Election 2026: Latest Polls - The New York Times",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 59.34
+    },
+    {
+      "id": 19070,
+      "title": "Berger election protests to go under review in key NC Senate race - WRAL",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 46.06
+    },
+    {
+      "id": 19071,
+      "title": "‘The world was hard – this movie was meant to be a hug’: Ugo Bienvenu on his heartwarming eco-fable Arco",
+      "reasons": [
+        "weak election/politics relevance",
+        "insufficient election signal in title/body text"
+      ],
+      "analyzability_score": 57.88
+    },
+    {
+      "id": 19072,
+      "title": "Earlier absentee ballots headed to Dane County voter after ballot-counting controversy - The Daily Cardinal",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19073,
+      "title": "Delta County launches online ballot verification tool - KKCO 11 News",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19074,
+      "title": "‘Criminal’ or ‘kids throwing snowballs’? How a viral snow fight provoked Mamdani’s schism with NYPD",
+      "reasons": [
+        "weak election/politics relevance",
+        "insufficient election signal in title/body text"
+      ],
+      "analyzability_score": 54.88
+    },
+    {
+      "id": 19075,
+      "title": "2026 Primary Election Calendar: All the Dates Ahead of Midterms - NBC News",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 46.06
+    },
+    {
+      "id": 19076,
+      "title": "Javier Tebas reacts to Barcelona election result - 'They have chosen Alejandro Echevarria and me'",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 68.28
+    },
+    {
+      "id": 19077,
+      "title": "State Election Board pushes for faster action on shift away from QR codes on Georgia ballots - Georgia Recorder",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19079,
+      "title": "Beach parking, money in politics and more: Four San Diego measures move one step closer to November ballot",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 80.44
+    },
+    {
+      "id": 19080,
+      "title": "Pete Buttigieg rallies for Democrat in Michigan Senate race",
+      "reasons": [
+        "body too short for full claim analysis"
+      ],
+      "analyzability_score": 51.86
+    },
+    {
+      "id": 19081,
+      "title": "Nebraska Democratic Senate candidate Burbank sues to get back on the ballot - Nebraska Examiner",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 59.34
+    },
+    {
+      "id": 19082,
+      "title": "Luján Fights for Voting Rights Amid Trump’s Push to Suppress Millions of American Voters - Senator Ben Ray Luján (.gov)",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19083,
+      "title": "Eight takeaways from the Illinois primary election - Capitol News Illinois",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 46.06
+    },
+    {
+      "id": 19084,
+      "title": "Coalition Urges OpenAI to Scrap AI Ballot Measure Over Child Safety Concerns",
+      "reasons": [
+        "body too short for full claim analysis"
+      ],
+      "analyzability_score": 38.58
+    },
+    {
+      "id": 19085,
+      "title": "Ballot proposal to keep beach / bay parking free in San Diego passes committee hurdle - NBC 7 San Diego",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19086,
+      "title": "Sadiq Khan urges Labour to campaign on rejoining EU at next election",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 87.8
+    },
+    {
+      "id": 19087,
+      "title": "WATCH: Padilla, Schumer, Colleagues Join Voting Rights Advocates Fighting Back Against Republicans’ Anti-Voter SAVE America Act - Senator Alex Padilla (.gov)",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19088,
+      "title": "This RI bill is meant to counter the SAVE Act. What it does.",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 87.72
+    },
+    {
+      "id": 19089,
+      "title": "Judge orders counties to hold absentee ballots in Indiana Senate primary - Indiana Capital Chronicle",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 46.06
+    },
+    {
+      "id": 19090,
+      "title": "Only one candidate disqualified for NM House primary election — because of a typo - Source New Mexico",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 59.34
+    },
+    {
+      "id": 19091,
+      "title": "Who won what? Behind the results of Illinois’ 2026 primary election - WBEZ Chicago",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 46.06
+    },
+    {
+      "id": 19092,
+      "title": "Juliana Stratton looking to make history in US Senate race",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 85.08
+    },
+    {
+      "id": 19093,
+      "title": "Google co-founder spends $45m in fight against California billionaire tax",
+      "reasons": [
+        "weak election/politics relevance"
+      ],
+      "analyzability_score": 62.2
+    },
+    {
+      "id": 19094,
+      "title": "Nebraska Supreme Court justice puts Mark Martinez back on ballot for Douglas County sheriff - Nebraska Examiner",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19095,
+      "title": "Unofficial results for Kane County sheriff, treasurer, clerk",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 88.76
+    },
+    {
+      "id": 19097,
+      "title": "One candidate back on Nebraska ballot, another awaits decision - Nebraska Public Media",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 46.06
+    },
+    {
+      "id": 19098,
+      "title": "Campaign challenging Ohio’s intoxicating hemp regulations fails, won’t get on fall ballot",
+      "reasons": [
+        "body too short for full claim analysis"
+      ],
+      "analyzability_score": 51.86
+    },
+    {
+      "id": 19099,
+      "title": "Ballot is set for May 26 primary runoff, featuring Cornyn-Paxton showdown - San Antonio Report",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 46.06
+    },
+    {
+      "id": 19100,
+      "title": "Starmer unlikely to allocate more time for assisted dying bill, ministers believe",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 75.72
+    },
+    {
+      "id": 19101,
+      "title": "Two anti-trans ballot measures will appear on 2026 Colorado ballot - Colorado Newsline",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 35.66
+    },
+    {
+      "id": 19102,
+      "title": "How Southern legislatures are trying to block economic progress by restricting access to ballot initiatives - Economic Policy Institute",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19103,
+      "title": "Voting Rights Advocates Announce Louisiana Voting Rights Act – Crucial Legislation to Protect Louisiana Voters from Discrimination - Legal Defense Fund",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 35.66
+    },
+    {
+      "id": 19104,
+      "title": "Louisiana Needs its Own Voting Rights Act - Legal Defense Fund",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19105,
+      "title": "What Could Go Wrong? An Election Denier Is About to Run Homeland Security",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 83.64
+    },
+    {
+      "id": 19106,
+      "title": "In 2022, TX Dem Senate Candidate James Talarico Pushed Veganism to Fight Climate Change",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 86.84
+    },
+    {
+      "id": 19107,
+      "title": "Review: Project Hail Mary",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy",
+        "weak election/politics relevance",
+        "insufficient election signal in title/body text"
+      ],
+      "analyzability_score": 19.5
+    },
+    {
+      "id": 19108,
+      "title": "'CODE RED' Rockets to #9 on Amazon's 'Movers & Shakers' List",
+      "reasons": [
+        "weak election/politics relevance",
+        "insufficient election signal in title/body text"
+      ],
+      "analyzability_score": 60.76
+    },
+    {
+      "id": 19109,
+      "title": "MS Now makes first major programming moves since name change",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 63.64
+    },
+    {
+      "id": 19110,
+      "title": "The World Is on Fire. Gas Prices Are Rising. Republicans Are Trying to Make it Harder to Vote.",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 85.8
+    },
+    {
+      "id": 19111,
+      "title": "John Roberts Says It Isn’t Justices’ Job To Carry Water For Presidents Who Appoint Them",
+      "reasons": [
+        "weak election/politics relevance",
+        "insufficient election signal in title/body text"
+      ],
+      "analyzability_score": 53.88
+    },
+    {
+      "id": 19112,
+      "title": "Senate Republicans’ last-minute SAVE Act rewrite includes anti-transgender provisions",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 75.68
+    },
+    {
+      "id": 19113,
+      "title": "Crypto industry ties were a liability in Illinois primary",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 95.0
+    },
+    {
+      "id": 19114,
+      "title": "The Party of AOC or AIPAC? In Illinois, Neither Bloc Could Dominate",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 80.76
+    },
+    {
+      "id": 19115,
+      "title": "Juliana Stratton wins Illinois Democratic primary for US Senate - BBC",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 42.7
+    },
+    {
+      "id": 19116,
+      "title": "MS NOW cuts an hour from ‘Morning Joe’ in drastic overhaul with changes for Stephanie Ruhle, Alicia Menendez",
+      "reasons": [
+        "weak election/politics relevance",
+        "insufficient election signal in title/body text"
+      ],
+      "analyzability_score": 58.36
+    },
+    {
+      "id": 19117,
+      "title": "California arrests thousands on minor drug charges, but few get treatment",
+      "reasons": [
+        "weak election/politics relevance",
+        "insufficient election signal in title/body text"
+      ],
+      "analyzability_score": 57.88
+    },
+    {
+      "id": 19118,
+      "title": "New Blockgraph Launch Enables Faster Custom Audience Targeting for Political Campaigns Across TV in Advance of the 2026 Midterm Cycle",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 70.28
+    },
+    {
+      "id": 19119,
+      "title": "Washington opens Tesla’s direct EV sales loophole to Rivian and Lucid",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 28.7
+    },
+    {
+      "id": 19120,
+      "title": "The World’s Tax-the-Rich Debate Is Heating Up",
+      "reasons": [
+        "weak election/politics relevance",
+        "insufficient election signal in title/body text"
+      ],
+      "analyzability_score": 48.0
+    },
+    {
+      "id": 19121,
+      "title": "Barcelona’s Joan Laporta reveals details about Lionel Messi’s possible return: ‘The doors at Barca are always open to him’",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 75.72
+    },
+    {
+      "id": 19122,
+      "title": "Two dozen House Republicans go to war with Senate GOP over SAVE America Act",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 88.2
+    },
+    {
+      "id": 19123,
+      "title": "La Liga chief reacts to Laporta’s landslide victory in Barcelona elections – ‘With the difference in votes…’",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 37.9
+    },
+    {
+      "id": 19124,
+      "title": "One little-known meeting helps decide what Americans can afford — and what they can’t",
+      "reasons": [
+        "weak election/politics relevance",
+        "insufficient election signal in title/body text"
+      ],
+      "analyzability_score": 60.76
+    },
+    {
+      "id": 19125,
+      "title": "Expect big game from Kevin Durant, and Rockets to get immediate payback Wednesday against streaking Lakers",
+      "reasons": [
+        "weak election/politics relevance",
+        "insufficient election signal in title/body text"
+      ],
+      "analyzability_score": 60.76
+    },
+    {
+      "id": 19126,
+      "title": "Williamsburg Organizers Rally Support From Property Owners for Northside BID",
+      "reasons": [
+        "weak election/politics relevance",
+        "insufficient election signal in title/body text"
+      ],
+      "analyzability_score": 47.0
+    },
+    {
+      "id": 19127,
+      "title": "Heavy Crownz aims for the Chicago rap canon with Trench Baby Turned Farmer",
+      "reasons": [
+        "weak election/politics relevance",
+        "insufficient election signal in title/body text"
+      ],
+      "analyzability_score": 60.76
+    },
+    {
+      "id": 19128,
+      "title": "O’Keefe Media Group Releases Undercover Video Exposing a California Elections Fraud Cash for Ballots Scheme – DOJ Responds",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 70.04
+    },
+    {
+      "id": 19129,
+      "title": "Trump’s withheld endorsement hangs over Senate primary in Texas - The Washington Post",
+      "reasons": [
+        "body too short for full claim analysis"
+      ],
+      "analyzability_score": 63.5
+    },
+    {
+      "id": 19130,
+      "title": "Kat Abughazaleh loses primary election bid for Illinois U.S. House seat - The 19th News",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 42.7
+    },
+    {
+      "id": 19131,
+      "title": "'Off-the-charts' turnout in Democratic primary astounds analyst: 'Number is huge'",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 44.86
+    },
+    {
+      "id": 19132,
+      "title": "Biss wins Democratic primary in Illinois House race defined by Israel support - The Hill",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 50.7
+    },
+    {
+      "id": 19133,
+      "title": "How the Oneida Nation of Wisconsin got their land back",
+      "reasons": [
+        "weak election/politics relevance",
+        "insufficient election signal in title/body text"
+      ],
+      "analyzability_score": 55.0
+    },
+    {
+      "id": 19134,
+      "title": "Wake County Board of Elections certifies results of the 2026 Primary Election - wake.gov",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 59.34
+    }
+  ],
+  "annotations": [
+    {
+      "article_meta": {
+        "id": 19078,
+        "provider": "gnews",
+        "source": "NBC 5 Chicago",
+        "title": "Illinois Senate race comes down to Juliana Stratton, Don Tracy",
+        "description": "The Tuesday primary set the general election battle for Illinois’ U.S. Senate seat between Lt. Gov. Juliana Stratton and former GOP chair Don Tracy.",
+        "url": "https://www.nbcchicago.com/news/local/chicago-politics/don-tracy-says-hes-ready-for-senate-election-battle-vs-juliana-stratton/3910482/",
+        "canonical_url": "https://www.nbcchicago.com/news/local/chicago-politics/don-tracy-says-hes-ready-for-senate-election-battle-vs-juliana-stratton/3910482/",
+        "published_at": "2026-03-19T00:46:41+00:00"
+      },
+      "selection_meta": {
+        "selected_for_trial": true,
+        "selection_reason": "quality=90.0, relevance=100.0, words=488, unique_terms=6",
+        "content_source_used": "content",
+        "notes": []
+      },
+      "headline_analysis": {
+        "headline_contains_claim": false,
+        "headline_claims": [],
+        "headline_clickbait_score_raw": 0.0,
+        "headline_clickbait_score": 0.0,
+        "headline_sensationalism_score_raw": 0.0,
+        "headline_sensationalism_score": 0.0,
+        "headline_emotional_loading_score_raw": 0.0,
+        "headline_emotional_loading_score": 0.0,
+        "headline_body_alignment_score_raw": 0.0,
+        "headline_body_alignment_score": 0.0
+      },
+      "body_claims": [],
+      "article_level_analysis": {},
+      "execution_meta": {
+        "model": "qwen3:4b",
+        "mode": "smoke",
+        "stages_run": [
+          "headline",
+          "smoke_skip_after_headline"
+        ],
+        "parse_warnings": [],
+        "model_warnings": [
+          "smoke mode: skipped Stage B/C/D by design"
+        ],
+        "claim_scoring_issue_breakdown": {
+          "missing_fields": {
+            "count": 0,
+            "examples": []
+          },
+          "invalid_labels": {
+            "count": 0,
+            "examples": []
+          },
+          "out_of_range_scores": {
+            "count": 0,
+            "examples": []
+          }
+        },
+        "raw_response_files": {
+          "headline": [
+            "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_022125_smoke\\raw_stage_responses\\article_19078\\stage_a_headline.json"
+          ]
+        },
+        "completion_status": "complete"
+      }
+    }
+  ]
+}

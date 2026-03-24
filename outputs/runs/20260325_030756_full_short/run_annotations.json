@@ -1,0 +1,1732 @@
+{
+  "run_mode": "full-short",
+  "criteria_source_file": "CLAIM_ANALYSIS_CRITERIA.md",
+  "model_requested": "qwen3:8b",
+  "model_used": "qwen3:8b",
+  "run_timestamp_utc": "2026-03-24T16:14:56.231793+00:00",
+  "selected_article_ids": [
+    19078,
+    19096
+  ],
+  "skip_reason_counts": {
+    "body too short for full claim analysis": 586,
+    "body quality too low or noisy": 445,
+    "weak election/politics relevance": 860,
+    "insufficient election signal in title/body text": 806,
+    "lower analyzability rank for trial subset": 439,
+    "likely liveblog style, may be unstable for 4B trial": 9
+  },
+  "skipped_examples": [
+    {
+      "id": 19053,
+      "title": "Elizabeth Warren endorses Graham Platner in Maine senate race - WBUR",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19054,
+      "title": "Results of Libraries on the Ballot in Illinois - EveryLibrary",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19055,
+      "title": "Immigration bill dies; Gender-affirming surgery for minors makes the ballot; Bears Ears resource management plan under threat - KGNU",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19056,
+      "title": "Move back to directly elected Palm Springs mayor could be on ballot - The Desert Sun",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19057,
+      "title": "Warren endorses Platner in Maine Senate race - The Hill",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19058,
+      "title": "Lawmakers weigh starter home ballot question - Massachusetts Lawyers Weekly",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19059,
+      "title": "The process to fill seat, ballot spot after death of N.C. Rep. Mike Clampitt - WLOS",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 35.78
+    },
+    {
+      "id": 19060,
+      "title": "Howard-Suamico School District puts referendums on April ballot - Spectrum News",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19061,
+      "title": "Maine U.S. Senate Election 2026: Latest Polls - The New York Times",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 59.34
+    },
+    {
+      "id": 19062,
+      "title": "Illinois U.S. Senate Election 2026: Latest Polls - The New York Times",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 59.34
+    },
+    {
+      "id": 19063,
+      "title": "How the SAVE Act and Pending State Legislation Could Impact Voting in Tennessee - Nashville Banner",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19064,
+      "title": "Voter guide: Two Hickman Mills ballot questions could help reduce budget deficit - thebeaconnews.org",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19065,
+      "title": "North Carolina U.S. Senate Election 2026: Latest Polls - The New York Times",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 59.34
+    },
+    {
+      "id": 19066,
+      "title": "Elizabeth Warren endorses Zach Wahls in Iowa's US Senate primary race - The Des Moines Register",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 46.06
+    },
+    {
+      "id": 19067,
+      "title": "Ohio U.S. Senate Election 2026: Latest Polls - The New York Times",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 59.34
+    },
+    {
+      "id": 19068,
+      "title": "Campaign challenging Ohio’s intoxicating hemp regulations fails, won’t get on fall ballot - Cleveland.com",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 46.06
+    },
+    {
+      "id": 19069,
+      "title": "Texas U.S. Senate Election 2026: Latest Polls - The New York Times",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 59.34
+    },
+    {
+      "id": 19070,
+      "title": "Berger election protests to go under review in key NC Senate race - WRAL",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 46.06
+    },
+    {
+      "id": 19071,
+      "title": "‘The world was hard – this movie was meant to be a hug’: Ugo Bienvenu on his heartwarming eco-fable Arco",
+      "reasons": [
+        "weak election/politics relevance",
+        "insufficient election signal in title/body text"
+      ],
+      "analyzability_score": 57.88
+    },
+    {
+      "id": 19072,
+      "title": "Earlier absentee ballots headed to Dane County voter after ballot-counting controversy - The Daily Cardinal",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19073,
+      "title": "Delta County launches online ballot verification tool - KKCO 11 News",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19074,
+      "title": "‘Criminal’ or ‘kids throwing snowballs’? How a viral snow fight provoked Mamdani’s schism with NYPD",
+      "reasons": [
+        "weak election/politics relevance",
+        "insufficient election signal in title/body text"
+      ],
+      "analyzability_score": 54.88
+    },
+    {
+      "id": 19075,
+      "title": "2026 Primary Election Calendar: All the Dates Ahead of Midterms - NBC News",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 46.06
+    },
+    {
+      "id": 19076,
+      "title": "Javier Tebas reacts to Barcelona election result - 'They have chosen Alejandro Echevarria and me'",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 68.28
+    },
+    {
+      "id": 19077,
+      "title": "State Election Board pushes for faster action on shift away from QR codes on Georgia ballots - Georgia Recorder",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19079,
+      "title": "Beach parking, money in politics and more: Four San Diego measures move one step closer to November ballot",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 80.44
+    },
+    {
+      "id": 19080,
+      "title": "Pete Buttigieg rallies for Democrat in Michigan Senate race",
+      "reasons": [
+        "body too short for full claim analysis"
+      ],
+      "analyzability_score": 51.86
+    },
+    {
+      "id": 19081,
+      "title": "Nebraska Democratic Senate candidate Burbank sues to get back on the ballot - Nebraska Examiner",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 59.34
+    },
+    {
+      "id": 19082,
+      "title": "Luján Fights for Voting Rights Amid Trump’s Push to Suppress Millions of American Voters - Senator Ben Ray Luján (.gov)",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19083,
+      "title": "Eight takeaways from the Illinois primary election - Capitol News Illinois",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 46.06
+    },
+    {
+      "id": 19084,
+      "title": "Coalition Urges OpenAI to Scrap AI Ballot Measure Over Child Safety Concerns",
+      "reasons": [
+        "body too short for full claim analysis"
+      ],
+      "analyzability_score": 38.58
+    },
+    {
+      "id": 19085,
+      "title": "Ballot proposal to keep beach / bay parking free in San Diego passes committee hurdle - NBC 7 San Diego",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19086,
+      "title": "Sadiq Khan urges Labour to campaign on rejoining EU at next election",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 87.8
+    },
+    {
+      "id": 19087,
+      "title": "WATCH: Padilla, Schumer, Colleagues Join Voting Rights Advocates Fighting Back Against Republicans’ Anti-Voter SAVE America Act - Senator Alex Padilla (.gov)",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19088,
+      "title": "This RI bill is meant to counter the SAVE Act. What it does.",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 87.72
+    },
+    {
+      "id": 19089,
+      "title": "Judge orders counties to hold absentee ballots in Indiana Senate primary - Indiana Capital Chronicle",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 46.06
+    },
+    {
+      "id": 19090,
+      "title": "Only one candidate disqualified for NM House primary election — because of a typo - Source New Mexico",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 59.34
+    },
+    {
+      "id": 19091,
+      "title": "Who won what? Behind the results of Illinois’ 2026 primary election - WBEZ Chicago",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 46.06
+    },
+    {
+      "id": 19092,
+      "title": "Juliana Stratton looking to make history in US Senate race",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 85.08
+    },
+    {
+      "id": 19093,
+      "title": "Google co-founder spends $45m in fight against California billionaire tax",
+      "reasons": [
+        "weak election/politics relevance"
+      ],
+      "analyzability_score": 62.2
+    },
+    {
+      "id": 19094,
+      "title": "Nebraska Supreme Court justice puts Mark Martinez back on ballot for Douglas County sheriff - Nebraska Examiner",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19095,
+      "title": "Unofficial results for Kane County sheriff, treasurer, clerk",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 88.76
+    },
+    {
+      "id": 19097,
+      "title": "One candidate back on Nebraska ballot, another awaits decision - Nebraska Public Media",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 46.06
+    },
+    {
+      "id": 19098,
+      "title": "Campaign challenging Ohio’s intoxicating hemp regulations fails, won’t get on fall ballot",
+      "reasons": [
+        "body too short for full claim analysis"
+      ],
+      "analyzability_score": 51.86
+    },
+    {
+      "id": 19099,
+      "title": "Ballot is set for May 26 primary runoff, featuring Cornyn-Paxton showdown - San Antonio Report",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 46.06
+    },
+    {
+      "id": 19100,
+      "title": "Starmer unlikely to allocate more time for assisted dying bill, ministers believe",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 75.72
+    },
+    {
+      "id": 19101,
+      "title": "Two anti-trans ballot measures will appear on 2026 Colorado ballot - Colorado Newsline",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 35.66
+    },
+    {
+      "id": 19102,
+      "title": "How Southern legislatures are trying to block economic progress by restricting access to ballot initiatives - Economic Policy Institute",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19103,
+      "title": "Voting Rights Advocates Announce Louisiana Voting Rights Act – Crucial Legislation to Protect Louisiana Voters from Discrimination - Legal Defense Fund",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 35.66
+    },
+    {
+      "id": 19104,
+      "title": "Louisiana Needs its Own Voting Rights Act - Legal Defense Fund",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 32.78
+    },
+    {
+      "id": 19105,
+      "title": "What Could Go Wrong? An Election Denier Is About to Run Homeland Security",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 83.64
+    },
+    {
+      "id": 19106,
+      "title": "In 2022, TX Dem Senate Candidate James Talarico Pushed Veganism to Fight Climate Change",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 86.84
+    },
+    {
+      "id": 19107,
+      "title": "Review: Project Hail Mary",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy",
+        "weak election/politics relevance",
+        "insufficient election signal in title/body text"
+      ],
+      "analyzability_score": 19.5
+    },
+    {
+      "id": 19108,
+      "title": "'CODE RED' Rockets to #9 on Amazon's 'Movers & Shakers' List",
+      "reasons": [
+        "weak election/politics relevance",
+        "insufficient election signal in title/body text"
+      ],
+      "analyzability_score": 60.76
+    },
+    {
+      "id": 19109,
+      "title": "MS Now makes first major programming moves since name change",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 63.64
+    },
+    {
+      "id": 19110,
+      "title": "The World Is on Fire. Gas Prices Are Rising. Republicans Are Trying to Make it Harder to Vote.",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 85.8
+    },
+    {
+      "id": 19111,
+      "title": "John Roberts Says It Isn’t Justices’ Job To Carry Water For Presidents Who Appoint Them",
+      "reasons": [
+        "weak election/politics relevance",
+        "insufficient election signal in title/body text"
+      ],
+      "analyzability_score": 53.88
+    },
+    {
+      "id": 19112,
+      "title": "Senate Republicans’ last-minute SAVE Act rewrite includes anti-transgender provisions",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 75.68
+    },
+    {
+      "id": 19113,
+      "title": "Crypto industry ties were a liability in Illinois primary",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 95.0
+    },
+    {
+      "id": 19114,
+      "title": "The Party of AOC or AIPAC? In Illinois, Neither Bloc Could Dominate",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 80.76
+    },
+    {
+      "id": 19115,
+      "title": "Juliana Stratton wins Illinois Democratic primary for US Senate - BBC",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 42.7
+    },
+    {
+      "id": 19116,
+      "title": "MS NOW cuts an hour from ‘Morning Joe’ in drastic overhaul with changes for Stephanie Ruhle, Alicia Menendez",
+      "reasons": [
+        "weak election/politics relevance",
+        "insufficient election signal in title/body text"
+      ],
+      "analyzability_score": 58.36
+    },
+    {
+      "id": 19117,
+      "title": "California arrests thousands on minor drug charges, but few get treatment",
+      "reasons": [
+        "weak election/politics relevance",
+        "insufficient election signal in title/body text"
+      ],
+      "analyzability_score": 57.88
+    },
+    {
+      "id": 19118,
+      "title": "New Blockgraph Launch Enables Faster Custom Audience Targeting for Political Campaigns Across TV in Advance of the 2026 Midterm Cycle",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 70.28
+    },
+    {
+      "id": 19119,
+      "title": "Washington opens Tesla’s direct EV sales loophole to Rivian and Lucid",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 28.7
+    },
+    {
+      "id": 19120,
+      "title": "The World’s Tax-the-Rich Debate Is Heating Up",
+      "reasons": [
+        "weak election/politics relevance",
+        "insufficient election signal in title/body text"
+      ],
+      "analyzability_score": 48.0
+    },
+    {
+      "id": 19121,
+      "title": "Barcelona’s Joan Laporta reveals details about Lionel Messi’s possible return: ‘The doors at Barca are always open to him’",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 75.72
+    },
+    {
+      "id": 19122,
+      "title": "Two dozen House Republicans go to war with Senate GOP over SAVE America Act",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 88.2
+    },
+    {
+      "id": 19123,
+      "title": "La Liga chief reacts to Laporta’s landslide victory in Barcelona elections – ‘With the difference in votes…’",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 37.9
+    },
+    {
+      "id": 19124,
+      "title": "One little-known meeting helps decide what Americans can afford — and what they can’t",
+      "reasons": [
+        "weak election/politics relevance",
+        "insufficient election signal in title/body text"
+      ],
+      "analyzability_score": 60.76
+    },
+    {
+      "id": 19125,
+      "title": "Expect big game from Kevin Durant, and Rockets to get immediate payback Wednesday against streaking Lakers",
+      "reasons": [
+        "weak election/politics relevance",
+        "insufficient election signal in title/body text"
+      ],
+      "analyzability_score": 60.76
+    },
+    {
+      "id": 19126,
+      "title": "Williamsburg Organizers Rally Support From Property Owners for Northside BID",
+      "reasons": [
+        "weak election/politics relevance",
+        "insufficient election signal in title/body text"
+      ],
+      "analyzability_score": 47.0
+    },
+    {
+      "id": 19127,
+      "title": "Heavy Crownz aims for the Chicago rap canon with Trench Baby Turned Farmer",
+      "reasons": [
+        "weak election/politics relevance",
+        "insufficient election signal in title/body text"
+      ],
+      "analyzability_score": 60.76
+    },
+    {
+      "id": 19128,
+      "title": "O’Keefe Media Group Releases Undercover Video Exposing a California Elections Fraud Cash for Ballots Scheme – DOJ Responds",
+      "reasons": [
+        "lower analyzability rank for trial subset"
+      ],
+      "analyzability_score": 70.04
+    },
+    {
+      "id": 19129,
+      "title": "Trump’s withheld endorsement hangs over Senate primary in Texas - The Washington Post",
+      "reasons": [
+        "body too short for full claim analysis"
+      ],
+      "analyzability_score": 63.5
+    },
+    {
+      "id": 19130,
+      "title": "Kat Abughazaleh loses primary election bid for Illinois U.S. House seat - The 19th News",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 42.7
+    },
+    {
+      "id": 19131,
+      "title": "'Off-the-charts' turnout in Democratic primary astounds analyst: 'Number is huge'",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 44.86
+    },
+    {
+      "id": 19132,
+      "title": "Biss wins Democratic primary in Illinois House race defined by Israel support - The Hill",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 50.7
+    },
+    {
+      "id": 19133,
+      "title": "How the Oneida Nation of Wisconsin got their land back",
+      "reasons": [
+        "weak election/politics relevance",
+        "insufficient election signal in title/body text"
+      ],
+      "analyzability_score": 55.0
+    },
+    {
+      "id": 19134,
+      "title": "Wake County Board of Elections certifies results of the 2026 Primary Election - wake.gov",
+      "reasons": [
+        "body too short for full claim analysis",
+        "body quality too low or noisy"
+      ],
+      "analyzability_score": 59.34
+    }
+  ],
+  "annotations": [
+    {
+      "article_meta": {
+        "id": 19078,
+        "provider": "gnews",
+        "source": "NBC 5 Chicago",
+        "title": "Illinois Senate race comes down to Juliana Stratton, Don Tracy",
+        "description": "The Tuesday primary set the general election battle for Illinois’ U.S. Senate seat between Lt. Gov. Juliana Stratton and former GOP chair Don Tracy.",
+        "url": "https://www.nbcchicago.com/news/local/chicago-politics/don-tracy-says-hes-ready-for-senate-election-battle-vs-juliana-stratton/3910482/",
+        "canonical_url": "https://www.nbcchicago.com/news/local/chicago-politics/don-tracy-says-hes-ready-for-senate-election-battle-vs-juliana-stratton/3910482/",
+        "published_at": "2026-03-19T00:46:41+00:00"
+      },
+      "selection_meta": {
+        "selected_for_trial": true,
+        "selection_reason": "quality=90.0, relevance=100.0, words=488, unique_terms=6",
+        "content_source_used": "content",
+        "notes": []
+      },
+      "headline_analysis": {
+        "headline_contains_claim": true,
+        "headline_claims": [
+          "The Tuesday primary set the general election battle for Illinois’ U.S. Senate seat between Lt. Gov. Juliana Stratton and former GOP chair Don Tracy."
+        ],
+        "headline_clickbait_score_raw": 1.0,
+        "headline_clickbait_score": 0.2,
+        "headline_sensationalism_score_raw": 1.0,
+        "headline_sensationalism_score": 0.2,
+        "headline_emotional_loading_score_raw": 1.0,
+        "headline_emotional_loading_score": 0.2,
+        "headline_body_alignment_score_raw": 0.0,
+        "headline_body_alignment_score": 0.0
+      },
+      "body_claims": [
+        {
+          "claim_id": "C1",
+          "claim_text": "The Tuesday primary set the general election battle for Illinois’ U.S. Senate seat between Lt. Gov. Juliana Stratton and former GOP chair Don Tracy.",
+          "source_span": "0-54",
+          "claim_type": "event",
+          "source_text": "The Tuesday primary set the general election battle for Illinois’ U.S. Senate seat between Lt. Gov. Juliana Stratton and former GOP chair Don Tracy.",
+          "source_entity": "NBC 5",
+          "attribution_label": "anonymous_or_vague",
+          "attribution_score_raw": 0.0,
+          "attribution_score": 0.0,
+          "verifiability_score_raw": 4.0,
+          "verifiability_score": 1.0,
+          "emotional_loading_score_raw": 0.0,
+          "emotional_loading_score": 0.0,
+          "topic_label": "elections",
+          "evidence_needed": "public records of primary election results",
+          "confidence": 0.95
+        },
+        {
+          "claim_id": "C2",
+          "claim_text": "Even though that election ended less than 24 hours ago, the two candidates are already gearing up for a race fought against the backdrop of Republicans and Democrats battling for control of the upper chamber.",
+          "source_span": "55-134",
+          "_debug_invalid_claim_type": "context",
+          "claim_type": null,
+          "source_text": "Even though that election ended less than 24 hours ago, the two candidates are already gearing up for a race fought against the backdrop of Republicans and Democrats battling for control of the upper chamber.",
+          "source_entity": "NBC 5",
+          "attribution_label": "anonymous_or_vague",
+          "attribution_score_raw": 0.0,
+          "attribution_score": 0.0,
+          "verifiability_score_raw": 3.0,
+          "verifiability_score": 0.75,
+          "emotional_loading_score_raw": 1.0,
+          "emotional_loading_score": 0.25,
+          "topic_label": "elections",
+          "evidence_needed": "news reports on the political context",
+          "confidence": 0.9
+        },
+        {
+          "claim_id": "C3",
+          "claim_text": "Tracy appeared at a GOP unity breakfast on Wednesday morning, appearing alongside other Republican candidates who had won their primaries.",
+          "source_span": "135-214",
+          "claim_type": "event",
+          "source_text": "Tracy appeared at a GOP unity breakfast on Wednesday morning, appearing alongside other Republican candidates who had won their primaries.",
+          "source_entity": "NBC 5",
+          "attribution_label": "anonymous_or_vague",
+          "attribution_score_raw": 0.0,
+          "attribution_score": 0.0,
+          "verifiability_score_raw": 3.0,
+          "verifiability_score": 0.75,
+          "emotional_loading_score_raw": 0.0,
+          "emotional_loading_score": 0.0,
+          "topic_label": "elections",
+          "evidence_needed": "news reports on Tracy's appearance",
+          "confidence": 0.9
+        },
+        {
+          "claim_id": "C4",
+          "claim_text": "An attorney who was born in Urbana and who has raised his children in Springfield, Tracy knows he’s in for an uphill fight against Stratton, who was endorsed by Illinois Gov. J.B. Pritzker and backed by political action committees funded by the governor’s personal fortune.",
+          "source_span": "215-354",
+          "_debug_invalid_claim_type": "context",
+          "claim_type": null,
+          "source_text": "An attorney who was born in Urbana and who has raised his children in Springfield, Tracy knows he’s in for an uphill fight against Stratton, who was endorsed by Illinois Gov. J.B. Pritzker and backed by political action committees funded by the governor’s personal fortune.",
+          "source_entity": "NBC 5",
+          "attribution_label": "anonymous_or_vague",
+          "attribution_score_raw": 0.0,
+          "attribution_score": 0.0,
+          "verifiability_score_raw": 3.0,
+          "verifiability_score": 0.75,
+          "emotional_loading_score_raw": 0.0,
+          "emotional_loading_score": 0.0,
+          "topic_label": "candidate_character",
+          "evidence_needed": "public records of endorsements and funding",
+          "confidence": 0.9
+        },
+        {
+          "claim_id": "C5",
+          "claim_text": "He insists however that he knows how to raise money to shrink that fundraising gap, and that he believes he can appeal to moderate voters in a race to flip Illinois’ U.S. Senate seat to the GOP column.",
+          "source_span": "355-474",
+          "_debug_invalid_claim_type": "statement",
+          "claim_type": null,
+          "source_text": "He insists however that he knows how to raise money to shrink that fundraising gap, and that he believes he can appeal to moderate voters in a race to flip Illinois’ U.S. Senate seat to the GOP column.",
+          "source_entity": "NBC 5",
+          "attribution_label": "anonymous_or_vague",
+          "attribution_score_raw": 0.0,
+          "attribution_score": 0.0,
+          "verifiability_score_raw": 2.0,
+          "verifiability_score": 0.5,
+          "emotional_loading_score_raw": 1.0,
+          "emotional_loading_score": 0.25,
+          "topic_label": "elections",
+          "evidence_needed": "statements from Tracy and fundraising data",
+          "confidence": 0.85
+        },
+        {
+          "claim_id": "C6",
+          "claim_text": "I’d be foolish if I didn’t,” he said of being concerned about Stratton’s financial advantage. “But as state chairman, I learned how to raise money. I've been doing that for 20 years for a lot of Republican candidates, and there are a lot of good Republicans with resources in Chicago and Illinois.”",
+          "source_span": "475-634",
+          "_debug_invalid_claim_type": "statement",
+          "claim_type": null,
+          "source_text": "I’d be foolish if I didn’t,” he said of being concerned about Stratton’s financial advantage. “But as state chairman, I learned how to raise money. I've been doing that for 20 years for a lot of Republican candidates, and there are a lot of good Republicans with resources in Chicago and Illinois.”",
+          "source_entity": "NBC 5",
+          "attribution_label": "anonymous_or_vague",
+          "attribution_score_raw": 0.0,
+          "attribution_score": 0.0,
+          "verifiability_score_raw": 2.0,
+          "verifiability_score": 0.5,
+          "emotional_loading_score_raw": 1.0,
+          "emotional_loading_score": 0.25,
+          "topic_label": "elections",
+          "evidence_needed": "statements from Tracy and fundraising data",
+          "confidence": 0.85
+        },
+        {
+          "claim_id": "C7",
+          "claim_text": "Tracy won his primary campaign largely on the strength of a platform that included reducing cost of living and avoiding runaway inflation that the country saw in the wake of the COVID-19 pandemic.",
+          "source_span": "635-754",
+          "_debug_invalid_claim_type": "political_statement",
+          "claim_type": null,
+          "source_text": "Tracy won his primary campaign largely on the strength of a platform that included reducing cost of living and avoiding runaway inflation that the country saw in the wake of the COVID-19 pandemic.",
+          "source_entity": "Don Tracy",
+          "attribution_label": "named_but_incomplete",
+          "attribution_score_raw": 4.0,
+          "attribution_score": 1.0,
+          "verifiability_score_raw": 3.0,
+          "verifiability_score": 0.75,
+          "emotional_loading_score_raw": 1.0,
+          "emotional_loading_score": 0.25,
+          "topic_label": "elections",
+          "evidence_needed": "Verify Tracy's primary campaign results and platform focus.",
+          "confidence": 0.9
+        },
+        {
+          "claim_id": "C8",
+          "claim_text": "My top priority is to reduce the cost of living for all Illinoisans, especially the working families,” he said. “Democrats say they want to do that too. We agree on that. That is a big issue, but their solution to the affordability is more government subsidies, more government spending, which just causes inflation like we had added with Joe Biden. Our solution is to look at the root causes of inflation and to work on that.”",
+          "source_span": "755-954",
+          "_debug_invalid_claim_type": "political_statement",
+          "claim_type": null,
+          "source_text": "My top priority is to reduce the cost of living for all Illinoisans, especially the working families,” he said. “Democrats say they want to do that too. We agree on that. That is a big issue, but their solution to the affordability is more government subsidies, more government spending, which just causes inflation like we had added with Joe Biden. Our solution is to look at the root causes of inflation and to work on that.”",
+          "source_entity": "Don Tracy",
+          "attribution_label": "named_but_incomplete",
+          "attribution_score_raw": 4.0,
+          "attribution_score": 1.0,
+          "verifiability_score_raw": 3.0,
+          "verifiability_score": 0.75,
+          "emotional_loading_score_raw": 1.0,
+          "emotional_loading_score": 0.25,
+          "topic_label": "economic_claims",
+          "evidence_needed": "Verify Tracy's statements and the context of his political platform.",
+          "confidence": 0.9
+        },
+        {
+          "claim_id": "C9",
+          "claim_text": "Tracy says he is confident he can fundraise, but that he’ll require the backing of state and federal Republican officials to have a chance in the race.",
+          "source_span": "955-1034",
+          "_debug_invalid_claim_type": "political_statement",
+          "claim_type": null,
+          "source_text": "Tracy says he is confident he can fundraise, but that he’ll require the backing of state and federal Republican officials to have a chance in the race.",
+          "source_entity": "Don Tracy",
+          "attribution_label": "named_but_incomplete",
+          "attribution_score_raw": 4.0,
+          "attribution_score": 1.0,
+          "verifiability_score_raw": 3.0,
+          "verifiability_score": 0.75,
+          "emotional_loading_score_raw": 1.0,
+          "emotional_loading_score": 0.25,
+          "topic_label": "elections",
+          "evidence_needed": "Verify Tracy's fundraising claims and political strategy.",
+          "confidence": 0.9
+        },
+        {
+          "claim_id": "C10",
+          "claim_text": "For her part, Stratton says she is already pivoting to the general election, but that she’s not solely satisfied with a primary win that saw her fend off Reps. Raja Krishnamoorthi and Robin Kelly.",
+          "source_span": "1035-1154",
+          "_debug_invalid_claim_type": "political_statement",
+          "claim_type": null,
+          "source_text": "For her part, Stratton says she is already pivoting to the general election, but that she’s not solely satisfied with a primary win that saw her fend off Reps. Raja Krishnamoorthi and Robin Kelly.",
+          "source_entity": "Juliana Stratton",
+          "attribution_label": "named_but_incomplete",
+          "attribution_score_raw": 4.0,
+          "attribution_score": 1.0,
+          "verifiability_score_raw": 3.0,
+          "verifiability_score": 0.75,
+          "emotional_loading_score_raw": 1.0,
+          "emotional_loading_score": 0.25,
+          "topic_label": "elections",
+          "evidence_needed": "Verify Stratton's statements about her primary win and general election strategy.",
+          "confidence": 0.9
+        },
+        {
+          "claim_id": "C11",
+          "claim_text": "I'm not taking anything for granted,” she said. “I am going to work hard. I'm going to reach out to voters. I'm going to do my part to continue to unify our party and make sure that we are really tapped into what voters are looking for right now.”",
+          "source_span": "1155-1274",
+          "_debug_invalid_claim_type": "political_statement",
+          "claim_type": null,
+          "source_text": "I'm not taking anything for granted,” she said. “I am going to work hard. I'm going to reach out to voters. I'm going to do my part to continue to unify our party and make sure that we are really tapped into what voters are looking for right now.”",
+          "source_entity": "Juliana Stratton",
+          "attribution_label": "named_but_incomplete",
+          "attribution_score_raw": 4.0,
+          "attribution_score": 1.0,
+          "verifiability_score_raw": 3.0,
+          "verifiability_score": 0.75,
+          "emotional_loading_score_raw": 1.0,
+          "emotional_loading_score": 0.25,
+          "topic_label": "elections",
+          "evidence_needed": "Verify Stratton's statements about her campaign strategy and voter outreach.",
+          "confidence": 0.9
+        }
+      ],
+      "article_level_analysis": {
+        "word_count": 488,
+        "sentence_count": 31,
+        "sentences_containing_claims": 11,
+        "claim_count": 11,
+        "claims_per_100_words": 2.2541,
+        "claim_sentence_ratio": 0.3548,
+        "claim_density_score": 0.8,
+        "sentiment_emotion_components_raw": {
+          "emotional_intensity_raw": 1.5,
+          "inflammatory_language_raw": 1.0,
+          "fear_outrage_raw": 1.0,
+          "loaded_modifiers_raw": 1.5
+        },
+        "sentiment_emotion_score_raw": 1.25,
+        "sentiment_emotion_score": 0.25,
+        "linguistic_feature_components_raw": {
+          "sensationalism_raw": 2.0,
+          "hedging_misuse_raw": 1.0,
+          "clickbait_patterns_raw": 2.0,
+          "oversimplification_raw": 1.0
+        },
+        "linguistic_feature_score_raw": 1.5,
+        "linguistic_feature_score": 0.3,
+        "topic_sensitivity_score_raw": 3.0,
+        "topic_sensitivity_score": 0.75,
+        "source_attribution_score_raw": 1.8182,
+        "source_attribution_score": 0.4545,
+        "risk_score": 0.4914,
+        "verification_priority_score": 0.6451,
+        "topic_primary_label": "elections"
+      },
+      "execution_meta": {
+        "model": "qwen3:8b",
+        "mode": "full-short",
+        "stages_run": [
+          "headline",
+          "body_extraction",
+          "claim_scoring",
+          "article_scoring"
+        ],
+        "parse_warnings": [],
+        "model_warnings": [
+          "claim_scoring_b1_retry executed due invalid/missing fields",
+          "claim_type invalid label: context",
+          "claim_type invalid label: context",
+          "claim_type invalid label: statement",
+          "claim_type invalid label: statement",
+          "claim_scoring_b1_retry: invalid labels remained and were coerced to null",
+          "claim_scoring_b2_retry executed due invalid/missing fields",
+          "claim_type invalid label: political_statement",
+          "claim_type invalid label: political_statement",
+          "claim_type invalid label: political_statement",
+          "claim_type invalid label: political_statement",
+          "claim_type invalid label: political_statement",
+          "claim_scoring_b2_retry: invalid labels remained and were coerced to null"
+        ],
+        "claim_scoring_issue_breakdown": {
+          "missing_fields": {
+            "count": 0,
+            "examples": []
+          },
+          "invalid_labels": {
+            "count": 21,
+            "examples": [
+              {
+                "claim_id": "C1",
+                "field": "attribution_label",
+                "value_or_reason": "none"
+              },
+              {
+                "claim_id": "C10",
+                "field": "attribution_label",
+                "value_or_reason": "direct"
+              },
+              {
+                "claim_id": "C10",
+                "field": "claim_type",
+                "value_or_reason": "political_statement"
+              },
+              {
+                "claim_id": "C11",
+                "field": "attribution_label",
+                "value_or_reason": "direct"
+              },
+              {
+                "claim_id": "C11",
+                "field": "claim_type",
+                "value_or_reason": "political_statement"
+              },
+              {
+                "claim_id": "C2",
+                "field": "attribution_label",
+                "value_or_reason": "none"
+              },
+              {
+                "claim_id": "C2",
+                "field": "claim_type",
+                "value_or_reason": "context"
+              },
+              {
+                "claim_id": "C3",
+                "field": "attribution_label",
+                "value_or_reason": "none"
+              },
+              {
+                "claim_id": "C4",
+                "field": "attribution_label",
+                "value_or_reason": "none"
+              },
+              {
+                "claim_id": "C4",
+                "field": "claim_type",
+                "value_or_reason": "context"
+              },
+              {
+                "claim_id": "C5",
+                "field": "attribution_label",
+                "value_or_reason": "none"
+              },
+              {
+                "claim_id": "C5",
+                "field": "claim_type",
+                "value_or_reason": "statement"
+              },
+              {
+                "claim_id": "C6",
+                "field": "attribution_label",
+                "value_or_reason": "none"
+              },
+              {
+                "claim_id": "C6",
+                "field": "claim_type",
+                "value_or_reason": "statement"
+              },
+              {
+                "claim_id": "C7",
+                "field": "attribution_label",
+                "value_or_reason": "direct"
+              },
+              {
+                "claim_id": "C7",
+                "field": "claim_type",
+                "value_or_reason": "political_platform"
+              },
+              {
+                "claim_id": "C7",
+                "field": "claim_type",
+                "value_or_reason": "political_statement"
+              },
+              {
+                "claim_id": "C8",
+                "field": "attribution_label",
+                "value_or_reason": "direct"
+              },
+              {
+                "claim_id": "C8",
+                "field": "claim_type",
+                "value_or_reason": "political_statement"
+              },
+              {
+                "claim_id": "C9",
+                "field": "attribution_label",
+                "value_or_reason": "direct"
+              }
+            ]
+          },
+          "out_of_range_scores": {
+            "count": 0,
+            "examples": []
+          }
+        },
+        "raw_response_files": {
+          "headline": [
+            "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_030756_full_short\\raw_stage_responses\\article_19078\\stage_a_headline.json"
+          ],
+          "body_extraction": [
+            "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_030756_full_short\\raw_stage_responses\\article_19078\\stage_b_claims.json"
+          ],
+          "claim_scoring_b1": [
+            "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_030756_full_short\\raw_stage_responses\\article_19078\\stage_c_claim_scoring_batch_1.json"
+          ],
+          "claim_scoring_b1_retry": [
+            "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_030756_full_short\\raw_stage_responses\\article_19078\\stage_c_claim_scoring_batch_1_retry.json"
+          ],
+          "claim_scoring_b2": [
+            "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_030756_full_short\\raw_stage_responses\\article_19078\\stage_c_claim_scoring_batch_2.json"
+          ],
+          "claim_scoring_b2_retry": [
+            "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_030756_full_short\\raw_stage_responses\\article_19078\\stage_c_claim_scoring_batch_2_retry.json"
+          ],
+          "article_scoring": [
+            "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_030756_full_short\\raw_stage_responses\\article_19078\\stage_d_article_level.json"
+          ]
+        },
+        "completion_status": "complete"
+      }
+    },
+    {
+      "article_meta": {
+        "id": 19096,
+        "provider": "gnews",
+        "source": "NBC 5 Chicago",
+        "title": "MAP: How did Illinois vote in the primary election?",
+        "description": "Illinois' primary election saw a number of surprises and close races across the state.",
+        "url": "https://www.nbcchicago.com/illinois-election-2026/how-did-illinois-vote-in-the-primary-election-heres-a-map-of-the-results/3910275/",
+        "canonical_url": "https://www.nbcchicago.com/illinois-election-2026/how-did-illinois-vote-in-the-primary-election-heres-a-map-of-the-results/3910275/",
+        "published_at": "2026-03-18T21:23:53+00:00"
+      },
+      "selection_meta": {
+        "selected_for_trial": true,
+        "selection_reason": "quality=90.0, relevance=100.0, words=516, unique_terms=7",
+        "content_source_used": "content",
+        "notes": []
+      },
+      "headline_analysis": {
+        "headline_contains_claim": true,
+        "headline_claims": [
+          "Illinois' primary election saw a number of surprises and close races across the state."
+        ],
+        "headline_clickbait_score_raw": 1.0,
+        "headline_clickbait_score": 0.2,
+        "headline_sensationalism_score_raw": 1.0,
+        "headline_sensationalism_score": 0.2,
+        "headline_emotional_loading_score_raw": 1.0,
+        "headline_emotional_loading_score": 0.2,
+        "headline_body_alignment_score_raw": 1.0,
+        "headline_body_alignment_score": 0.25
+      },
+      "body_claims": [
+        {
+          "claim_id": "C1",
+          "claim_text": "Illinois' primary election saw a number of surprises and close races across the state.",
+          "source_span": "2-3",
+          "claim_type": "event",
+          "source_text": "Illinois' primary election saw a number of surprises and close races across the state.",
+          "source_entity": null,
+          "attribution_label": "named_but_incomplete",
+          "attribution_score_raw": 1.0,
+          "attribution_score": 0.25,
+          "verifiability_score_raw": 3.0,
+          "verifiability_score": 0.75,
+          "emotional_loading_score_raw": 1.0,
+          "emotional_loading_score": 0.25,
+          "topic_label": "elections",
+          "evidence_needed": "public election results",
+          "confidence": 0.85
+        },
+        {
+          "claim_id": "C2",
+          "claim_text": "The retirement of U.S. Sen Dick Durbin triggered a competitive campaign on the Democratic side.",
+          "source_span": "5-8",
+          "claim_type": "event",
+          "source_text": "The retirement of U.S. Sen Dick Durbin triggered a competitive campaign on the Democratic side.",
+          "source_entity": "Dick Durbin",
+          "attribution_label": "named_verifiable",
+          "attribution_score_raw": 4.0,
+          "attribution_score": 1.0,
+          "verifiability_score_raw": 4.0,
+          "verifiability_score": 1.0,
+          "emotional_loading_score_raw": 1.0,
+          "emotional_loading_score": 0.25,
+          "topic_label": "elections",
+          "evidence_needed": "news reports, official records",
+          "confidence": 0.95
+        },
+        {
+          "claim_id": "C3",
+          "claim_text": "Illinois Gov. JB Pritzker was unopposed in his primary.",
+          "source_span": "12-15",
+          "claim_type": "event",
+          "source_text": "Illinois Gov. JB Pritzker was unopposed in his primary.",
+          "source_entity": "JB Pritzker",
+          "attribution_label": "named_verifiable",
+          "attribution_score_raw": 4.0,
+          "attribution_score": 1.0,
+          "verifiability_score_raw": 4.0,
+          "verifiability_score": 1.0,
+          "emotional_loading_score_raw": 1.0,
+          "emotional_loading_score": 0.25,
+          "topic_label": "elections",
+          "evidence_needed": "official election results",
+          "confidence": 0.95
+        },
+        {
+          "claim_id": "C4",
+          "claim_text": "Candidate Darren Bailey, a former state senator whom Pritzker handily defeated in 2022, won his chance at a repeat.",
+          "source_span": "16-24",
+          "claim_type": "event",
+          "source_text": "Candidate Darren Bailey, a former state senator whom Pritzker handily defeated in 2022, won his chance at a repeat.",
+          "source_entity": "Darren Bailey",
+          "attribution_label": "named_verifiable",
+          "attribution_score_raw": 4.0,
+          "attribution_score": 1.0,
+          "verifiability_score_raw": 4.0,
+          "verifiability_score": 1.0,
+          "emotional_loading_score_raw": 1.0,
+          "emotional_loading_score": 0.25,
+          "topic_label": "elections",
+          "evidence_needed": "official election results",
+          "confidence": 0.95
+        },
+        {
+          "claim_id": "C5",
+          "claim_text": "Illinois Lt. Gov. Juliana Stratton won Tuesday's Democratic primary for U.S. Senate.",
+          "source_span": "26-31",
+          "claim_type": "event",
+          "source_text": "Illinois Lt. Gov. Juliana Stratton won Tuesday's Democratic primary for U.S. Senate.",
+          "source_entity": "Juliana Stratton",
+          "attribution_label": "named_verifiable",
+          "attribution_score_raw": 4.0,
+          "attribution_score": 1.0,
+          "verifiability_score_raw": 4.0,
+          "verifiability_score": 1.0,
+          "emotional_loading_score_raw": 1.0,
+          "emotional_loading_score": 0.25,
+          "topic_label": "elections",
+          "evidence_needed": "official election results",
+          "confidence": 0.95
+        },
+        {
+          "claim_id": "C6",
+          "claim_text": "Stratton lagged in fundraising but had the powerful backing of Illinois Gov. JB Pritzker.",
+          "source_span": "33-39",
+          "claim_type": "event",
+          "source_text": "Stratton lagged in fundraising but had the powerful backing of Illinois Gov. JB Pritzker.",
+          "source_entity": "Juliana Stratton, JB Pritzker",
+          "attribution_label": "named_verifiable",
+          "attribution_score_raw": 4.0,
+          "attribution_score": 1.0,
+          "verifiability_score_raw": 3.0,
+          "verifiability_score": 0.75,
+          "emotional_loading_score_raw": 1.0,
+          "emotional_loading_score": 0.25,
+          "topic_label": "elections",
+          "evidence_needed": "fundraising reports, campaign records",
+          "confidence": 0.9
+        },
+        {
+          "claim_id": "C7",
+          "claim_text": "The race featured 10 Democrats, including her closest challengers Reps. Raja Krishnamoorthi and Robin Kelly.",
+          "source_span": "41-48",
+          "claim_type": "other",
+          "source_text": "The race featured 10 Democrats, including her closest challengers Reps. Raja Krishnamoorthi and Robin Kelly.",
+          "source_entity": "Raja Krishnamoorthi, Robin Kelly",
+          "attribution_label": "named_but_incomplete",
+          "attribution_score_raw": 2.0,
+          "attribution_score": 0.5,
+          "verifiability_score_raw": 3.0,
+          "verifiability_score": 0.75,
+          "emotional_loading_score_raw": 1.0,
+          "emotional_loading_score": 0.25,
+          "topic_label": "elections",
+          "evidence_needed": "Verify the number of Democrats and their identities in the race.",
+          "confidence": 0.8
+        },
+        {
+          "claim_id": "C8",
+          "claim_text": "Dozens of candidates ran for five open seats in the Chicago area.",
+          "source_span": "50-54",
+          "claim_type": "other",
+          "source_text": "Dozens of candidates ran for five open seats in the Chicago area.",
+          "source_entity": "Chicago area",
+          "attribution_label": "named_but_incomplete",
+          "attribution_score_raw": 3.0,
+          "attribution_score": 0.75,
+          "verifiability_score_raw": 4.0,
+          "verifiability_score": 1.0,
+          "emotional_loading_score_raw": 0.0,
+          "emotional_loading_score": 0.0,
+          "topic_label": "elections",
+          "evidence_needed": "Confirm the number of candidates and the number of open seats in the Chicago area.",
+          "confidence": 0.95
+        },
+        {
+          "claim_id": "C9",
+          "claim_text": "In Kelly’s 2nd district, Cook County Commissioner Donna Miller emerged as the winner of a crowded Democratic field.",
+          "source_span": "56-63",
+          "claim_type": "other",
+          "source_text": "In Kelly’s 2nd district, Cook County Commissioner Donna Miller emerged as the winner of a crowded Democratic field.",
+          "source_entity": "Donna Miller, Cook County Commissioner",
+          "attribution_label": "named_but_incomplete",
+          "attribution_score_raw": 3.0,
+          "attribution_score": 0.75,
+          "verifiability_score_raw": 4.0,
+          "verifiability_score": 1.0,
+          "emotional_loading_score_raw": 0.0,
+          "emotional_loading_score": 0.0,
+          "topic_label": "elections",
+          "evidence_needed": "Verify Donna Miller's victory in Kelly’s 2nd district and the number of candidates.",
+          "confidence": 0.95
+        },
+        {
+          "claim_id": "C10",
+          "claim_text": "Miller will face off in November against Republican Michael Noack, who was unopposed.",
+          "source_span": "65-71",
+          "claim_type": "other",
+          "source_text": "Miller will face off in November against Republican Michael Noack, who was unopposed.",
+          "source_entity": "Michael Noack",
+          "attribution_label": "named_but_incomplete",
+          "attribution_score_raw": 3.0,
+          "attribution_score": 0.75,
+          "verifiability_score_raw": 4.0,
+          "verifiability_score": 1.0,
+          "emotional_loading_score_raw": 0.0,
+          "emotional_loading_score": 0.0,
+          "topic_label": "elections",
+          "evidence_needed": "Confirm Miller's November opponent and whether Noack was unopposed.",
+          "confidence": 0.95
+        },
+        {
+          "claim_id": "C11",
+          "claim_text": "The open seat in Krishnamoorthi’s suburban 8th District attracted eight Democrats and four Republicans.",
+          "source_span": "73-79",
+          "claim_type": "other",
+          "source_text": "The open seat in Krishnamoorthi’s suburban 8th District attracted eight Democrats and four Republicans.",
+          "source_entity": "Krishnamoorthi’s suburban 8th District",
+          "attribution_label": "named_but_incomplete",
+          "attribution_score_raw": 3.0,
+          "attribution_score": 0.75,
+          "verifiability_score_raw": 4.0,
+          "verifiability_score": 1.0,
+          "emotional_loading_score_raw": 0.0,
+          "emotional_loading_score": 0.0,
+          "topic_label": "elections",
+          "evidence_needed": "Verify the number of Democrats and Republicans in the 8th District race.",
+          "confidence": 0.95
+        },
+        {
+          "claim_id": "C12",
+          "claim_text": "Former U.S. Rep. Melissa Bean won the Democratic nomination and advances to face Republican Jennifer Davis.",
+          "source_span": "81-88",
+          "claim_type": "other",
+          "source_text": "Former U.S. Rep. Melissa Bean won the Democratic nomination and advances to face Republican Jennifer Davis.",
+          "source_entity": "Melissa Bean, Jennifer Davis",
+          "attribution_label": "named_but_incomplete",
+          "attribution_score_raw": 3.0,
+          "attribution_score": 0.75,
+          "verifiability_score_raw": 4.0,
+          "verifiability_score": 1.0,
+          "emotional_loading_score_raw": 0.0,
+          "emotional_loading_score": 0.0,
+          "topic_label": "elections",
+          "evidence_needed": "Confirm Melissa Bean's victory and her November opponent, Jennifer Davis.",
+          "confidence": 0.95
+        },
+        {
+          "claim_id": "C13",
+          "claim_text": "Two other House members are retiring after long careers.",
+          "source_span": "90-94",
+          "claim_type": "other",
+          "source_text": "Two other House members are retiring after long careers.",
+          "source_entity": null,
+          "attribution_label": "named_but_incomplete",
+          "attribution_score_raw": 2.0,
+          "attribution_score": 0.5,
+          "verifiability_score_raw": 3.0,
+          "verifiability_score": 0.75,
+          "emotional_loading_score_raw": 1.0,
+          "emotional_loading_score": 0.25,
+          "topic_label": "low_risk_topic",
+          "evidence_needed": "Check official records of retiring House members",
+          "confidence": 0.85
+        },
+        {
+          "claim_id": "C14",
+          "claim_text": "The 7th District of Rep. Danny Davis, who was first elected in 1996, covers parts of downtown, the West Side and suburbs.",
+          "source_span": "96-104",
+          "claim_type": "other",
+          "source_text": "The 7th District of Rep. Danny Davis, who was first elected in 1996, covers parts of downtown, the West Side and suburbs.",
+          "source_entity": "Rep. Danny Davis",
+          "attribution_label": "named_but_incomplete",
+          "attribution_score_raw": 3.0,
+          "attribution_score": 0.75,
+          "verifiability_score_raw": 4.0,
+          "verifiability_score": 1.0,
+          "emotional_loading_score_raw": 0.0,
+          "emotional_loading_score": 0.0,
+          "topic_label": "low_risk_topic",
+          "evidence_needed": "Check official district boundaries",
+          "confidence": 0.95
+        },
+        {
+          "claim_id": "C15",
+          "claim_text": "The candidate he endorsed, state Rep. La Shawn Ford won the nomination over a pool of candidates that included Chicago City Treasurer Melissa Conyears-Ervin.",
+          "source_span": "106-116",
+          "claim_type": "other",
+          "source_text": "The candidate he endorsed, state Rep. La Shawn Ford won the nomination over a pool of candidates that included Chicago City Treasurer Melissa Conyears-Ervin.",
+          "source_entity": "state Rep. La Shawn Ford",
+          "attribution_label": "named_but_incomplete",
+          "attribution_score_raw": 3.0,
+          "attribution_score": 0.75,
+          "verifiability_score_raw": 4.0,
+          "verifiability_score": 1.0,
+          "emotional_loading_score_raw": 0.0,
+          "emotional_loading_score": 0.0,
+          "topic_label": "low_risk_topic",
+          "evidence_needed": "Check official election results",
+          "confidence": 0.95
+        },
+        {
+          "claim_id": "C16",
+          "claim_text": "Chad Koppie won for the GOP.",
+          "source_span": "118-121",
+          "claim_type": "other",
+          "source_text": "Chad Koppie won for the GOP.",
+          "source_entity": "Chad Koppie",
+          "attribution_label": "named_but_incomplete",
+          "attribution_score_raw": 3.0,
+          "attribution_score": 0.75,
+          "verifiability_score_raw": 4.0,
+          "verifiability_score": 1.0,
+          "emotional_loading_score_raw": 0.0,
+          "emotional_loading_score": 0.0,
+          "topic_label": "low_risk_topic",
+          "evidence_needed": "Check official election results",
+          "confidence": 0.95
+        },
+        {
+          "claim_id": "C17",
+          "claim_text": "The primary for Schakowsky's 9th District seat was the most crowded.",
+          "source_span": "123-127",
+          "claim_type": "other",
+          "source_text": "The primary for Schakowsky's 9th District seat was the most crowded.",
+          "source_entity": "Schakowsky's 9th District",
+          "attribution_label": "named_but_incomplete",
+          "attribution_score_raw": 3.0,
+          "attribution_score": 0.75,
+          "verifiability_score_raw": 4.0,
+          "verifiability_score": 1.0,
+          "emotional_loading_score_raw": 0.0,
+          "emotional_loading_score": 0.0,
+          "topic_label": "low_risk_topic",
+          "evidence_needed": "Check official election results",
+          "confidence": 0.95
+        },
+        {
+          "claim_id": "C18",
+          "claim_text": "Among the 15 Democrats, Evanston Mayor Daniel Biss edged out digital creator Kat Abughazaleh and state Sen. Laura Fine, who was also backed by AIPAC.",
+          "source_span": "129-138",
+          "claim_type": "other",
+          "source_text": "Among the 15 Democrats, Evanston Mayor Daniel Biss edged out digital creator Kat Abughazaleh and state Sen. Laura Fine, who was also backed by AIPAC.",
+          "source_entity": "Evanston Mayor Daniel Biss",
+          "attribution_label": "named_but_incomplete",
+          "attribution_score_raw": 3.0,
+          "attribution_score": 0.75,
+          "verifiability_score_raw": 4.0,
+          "verifiability_score": 1.0,
+          "emotional_loading_score_raw": 0.0,
+          "emotional_loading_score": 0.0,
+          "topic_label": "low_risk_topic",
+          "evidence_needed": "Check official election results",
+          "confidence": 0.95
+        },
+        {
+          "claim_id": "C19",
+          "claim_text": "Republican John Elleson won the party's nomination.",
+          "source_span": "140-144",
+          "claim_type": "event",
+          "source_text": "Republican John Elleson won the party's nomination.",
+          "source_entity": "John Elleson",
+          "attribution_label": "named_verifiable",
+          "attribution_score_raw": 4.0,
+          "attribution_score": 1.0,
+          "verifiability_score_raw": 4.0,
+          "verifiability_score": 1.0,
+          "emotional_loading_score_raw": 0.0,
+          "emotional_loading_score": 0.0,
+          "topic_label": "elections",
+          "evidence_needed": "public records of primary election results",
+          "confidence": 0.95
+        }
+      ],
+      "article_level_analysis": {
+        "word_count": 516,
+        "sentence_count": 43,
+        "sentences_containing_claims": 19,
+        "claim_count": 19,
+        "claims_per_100_words": 3.6822,
+        "claim_sentence_ratio": 0.4419,
+        "claim_density_score": 1.0,
+        "sentiment_emotion_components_raw": {
+          "emotional_intensity_raw": 1.0,
+          "inflammatory_language_raw": 1.0,
+          "fear_outrage_raw": 1.0,
+          "loaded_modifiers_raw": 1.0
+        },
+        "sentiment_emotion_score_raw": 1.0,
+        "sentiment_emotion_score": 0.2,
+        "linguistic_feature_components_raw": {
+          "sensationalism_raw": 1.0,
+          "hedging_misuse_raw": 1.0,
+          "clickbait_patterns_raw": 1.0,
+          "oversimplification_raw": 1.0
+        },
+        "linguistic_feature_score_raw": 1.0,
+        "linguistic_feature_score": 0.2,
+        "topic_sensitivity_score_raw": 2.0,
+        "topic_sensitivity_score": 0.5,
+        "source_attribution_score_raw": 3.1053,
+        "source_attribution_score": 0.7763,
+        "risk_score": 0.3709,
+        "verification_priority_score": 0.5609,
+        "topic_primary_label": "elections"
+      },
+      "execution_meta": {
+        "model": "qwen3:8b",
+        "mode": "full-short",
+        "stages_run": [
+          "headline",
+          "body_extraction",
+          "claim_scoring",
+          "article_scoring"
+        ],
+        "parse_warnings": [],
+        "model_warnings": [
+          "claim_scoring_b1_retry executed due invalid/missing fields",
+          "claim_scoring_b2_retry executed due invalid/missing fields",
+          "claim_scoring_b3_retry executed due invalid/missing fields"
+        ],
+        "claim_scoring_issue_breakdown": {
+          "missing_fields": {
+            "count": 0,
+            "examples": []
+          },
+          "invalid_labels": {
+            "count": 36,
+            "examples": [
+              {
+                "claim_id": "C1",
+                "field": "attribution_label",
+                "value_or_reason": "weakly verifiable"
+              },
+              {
+                "claim_id": "C1",
+                "field": "claim_type",
+                "value_or_reason": "economic_claims"
+              },
+              {
+                "claim_id": "C10",
+                "field": "attribution_label",
+                "value_or_reason": "clearly verifiable"
+              },
+              {
+                "claim_id": "C10",
+                "field": "claim_type",
+                "value_or_reason": "elections"
+              },
+              {
+                "claim_id": "C11",
+                "field": "attribution_label",
+                "value_or_reason": "clearly verifiable"
+              },
+              {
+                "claim_id": "C11",
+                "field": "claim_type",
+                "value_or_reason": "elections"
+              },
+              {
+                "claim_id": "C12",
+                "field": "attribution_label",
+                "value_or_reason": "clearly verifiable"
+              },
+              {
+                "claim_id": "C12",
+                "field": "claim_type",
+                "value_or_reason": "elections"
+              },
+              {
+                "claim_id": "C13",
+                "field": "attribution_label",
+                "value_or_reason": "weakly verifiable"
+              },
+              {
+                "claim_id": "C13",
+                "field": "claim_type",
+                "value_or_reason": "economic_claims"
+              },
+              {
+                "claim_id": "C14",
+                "field": "attribution_label",
+                "value_or_reason": "clearly verifiable"
+              },
+              {
+                "claim_id": "C14",
+                "field": "claim_type",
+                "value_or_reason": "elections"
+              },
+              {
+                "claim_id": "C15",
+                "field": "attribution_label",
+                "value_or_reason": "clearly verifiable"
+              },
+              {
+                "claim_id": "C15",
+                "field": "claim_type",
+                "value_or_reason": "elections"
+              },
+              {
+                "claim_id": "C16",
+                "field": "attribution_label",
+                "value_or_reason": "clearly verifiable"
+              },
+              {
+                "claim_id": "C16",
+                "field": "claim_type",
+                "value_or_reason": "elections"
+              },
+              {
+                "claim_id": "C17",
+                "field": "attribution_label",
+                "value_or_reason": "clearly verifiable"
+              },
+              {
+                "claim_id": "C17",
+                "field": "claim_type",
+                "value_or_reason": "elections"
+              },
+              {
+                "claim_id": "C18",
+                "field": "attribution_label",
+                "value_or_reason": "clearly verifiable"
+              },
+              {
+                "claim_id": "C18",
+                "field": "claim_type",
+                "value_or_reason": "elections"
+              }
+            ]
+          },
+          "out_of_range_scores": {
+            "count": 0,
+            "examples": []
+          }
+        },
+        "raw_response_files": {
+          "headline": [
+            "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_030756_full_short\\raw_stage_responses\\article_19096\\stage_a_headline.json"
+          ],
+          "body_extraction": [
+            "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_030756_full_short\\raw_stage_responses\\article_19096\\stage_b_claims.json"
+          ],
+          "claim_scoring_b1": [
+            "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_030756_full_short\\raw_stage_responses\\article_19096\\stage_c_claim_scoring_batch_1.json"
+          ],
+          "claim_scoring_b1_retry": [
+            "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_030756_full_short\\raw_stage_responses\\article_19096\\stage_c_claim_scoring_batch_1_retry.json"
+          ],
+          "claim_scoring_b2": [
+            "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_030756_full_short\\raw_stage_responses\\article_19096\\stage_c_claim_scoring_batch_2.json"
+          ],
+          "claim_scoring_b2_retry": [
+            "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_030756_full_short\\raw_stage_responses\\article_19096\\stage_c_claim_scoring_batch_2_retry.json"
+          ],
+          "claim_scoring_b3": [
+            "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_030756_full_short\\raw_stage_responses\\article_19096\\stage_c_claim_scoring_batch_3.json"
+          ],
+          "claim_scoring_b3_retry": [
+            "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_030756_full_short\\raw_stage_responses\\article_19096\\stage_c_claim_scoring_batch_3_retry.json"
+          ],
+          "claim_scoring_b4": [
+            "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_030756_full_short\\raw_stage_responses\\article_19096\\stage_c_claim_scoring_batch_4.json"
+          ],
+          "article_scoring": [
+            "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_030756_full_short\\raw_stage_responses\\article_19096\\stage_d_article_level.json"
+          ]
+        },
+        "completion_status": "complete"
+      }
+    }
+  ]
+}

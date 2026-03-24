@@ -1,0 +1,23 @@
+[thinking]
+{
+  "body_claims": [
+    {
+      "claim_id": "C15",
+      "claim_text": "I am going to work hard. I'm going to reach out to voters. I'm going to do my part to continue to unify our party and make sure that we are really tapped into what voters are looking for right now.",
+      "source_span": "I am going to work hard. I'm going to reach out to voters. I'm going to do my part to continue to unify our party and make sure that we are really tapped into what voters are looking for right now.",
+      "claim_type": "quotation_based",
+      "source_text": "I'm going to work hard. I'm going to reach out to voters. I'm going to do my part to continue to unify our party and make sure that we are really tapped into what voters are looking for right now.",
+      "source_entity": "Stratton",
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 4,
+      "attribution_score": 1.0,
+      "verifiability_score_raw": 2,
+      "verifiability_score": 0.5,
+      "emotional_loading_score_raw": 1,
+      "emotional_loading_score": 0.25,
+      "topic_label": "elections",
+      "evidence_needed": "No evidence needed for this claim as it is a direct quote from Stratton.",
+      "confidence": 0.95
+    }
+  ]
+}

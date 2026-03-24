@@ -1,0 +1,9 @@
+{
+  "mode": "full-short",
+  "started_at": "2026-03-24T16:07:56.707696+00:00",
+  "finished_at": "2026-03-24T16:14:56.244685+00:00",
+  "model": "qwen3:8b",
+  "number_of_selected_articles": 2,
+  "number_of_completed_articles": 2,
+  "output_dir": "E:\\FAKE_TRUE_LLM_Label\\outputs\\runs\\20260325_030756_full_short"
+}

@@ -1,0 +1,23 @@
+[thinking]
+{
+  "body_claims": [
+    {
+      "claim_id": "C10",
+      "claim_text": "Democrats say they want to do that too. We agree on that. That is a big issue, but their solution to the affordability is more government subsidies, more government spending, which just causes inflation like we had added with Joe Biden.",
+      "source_span": "Democrats say they want to do that too. We agree on that. That is a big issue, but their solution to the affordability is more government subsidies, more government spending, which just causes inflation like we had added with Joe Biden.",
+      "claim_type": "quotation_based",
+      "source_text": "Democrats say they want to do that too. We agree on that. That is a big issue, but their solution to the affordability is more government subsidies, more government spending, which just causes inflation like we had added with Joe Biden.",
+      "source_entity": "null",
+      "attribution_label": "no_attribution",
+      "attribution_score_raw": 0,
+      "attribution_score": 0.0,
+      "verifiability_score_raw": 1,
+      "verifiability_score": 0.25,
+      "emotional_loading_score_raw": 1,
+      "emotional_loading_score": 0.25,
+      "topic_label": "economic_claims",
+      "evidence_needed": "Democrats' specific policy proposals and their impact on inflation",
+      "confidence": 0.95
+    }
+  ]
+}

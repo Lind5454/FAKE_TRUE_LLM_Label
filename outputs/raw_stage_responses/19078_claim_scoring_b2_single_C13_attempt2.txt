@@ -1,0 +1,23 @@
+[thinking]
+{
+  "body_claims": [
+    {
+      "claim_id": "C13",
+      "claim_text": "For her part, Stratton says she is already pivoting to the general election, but that she’s not solely satisfied with a primary win that saw her fend off Reps. Raja Krishnamoorthi and Robin Kelly.",
+      "source_span": "For her part, Stratton says she is already pivoting to the general election, but that she’s not solely satisfied with a primary win that saw her fend off Reps. Raja Krishnamoorthi and Robin Kelly.",
+      "claim_type": "quotation_based",
+      "source_text": "she said",
+      "source_entity": "Juliana Stratton",
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 4,
+      "attribution_score": 1.0,
+      "verifiability_score_raw": 3,
+      "verifiability_score": 0.75,
+      "emotional_loading_score_raw": 1,
+      "emotional_loading_score": 0.25,
+      "topic_label": "elections",
+      "evidence_needed": "None",
+      "confidence": 0.95
+    }
+  ]
+}

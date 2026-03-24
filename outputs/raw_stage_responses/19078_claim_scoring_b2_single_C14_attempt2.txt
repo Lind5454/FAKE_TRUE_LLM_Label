@@ -1,0 +1,23 @@
+[thinking]
+{
+  "body_claims": [
+    {
+      "claim_id": "C14",
+      "claim_text": "I'm not taking anything for granted,” she said.",
+      "source_span": "I'm not taking anything for granted,” she said.",
+      "claim_type": "quotation_based",
+      "source_text": "she said",
+      "source_entity": "null",
+      "attribution_label": "no_attribution",
+      "attribution_score_raw": 0,
+      "attribution_score": 0.0,
+      "verifiability_score_raw": 0,
+      "verifiability_score": 0.0,
+      "emotional_loading_score_raw": 0,
+      "emotional_loading_score": 0.0,
+      "topic_label": "elections",
+      "evidence_needed": "no evidence needed",
+      "confidence": 0.0
+    }
+  ]
+}

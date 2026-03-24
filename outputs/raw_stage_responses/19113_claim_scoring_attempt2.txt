@@ -1,0 +1,41 @@
+[thinking]
+{
+  "body_claims": [
+    {
+      "claim_id": "C1",
+      "claim_text": "You are given a task to analyze a set of claims from a news article about cryptocurrency and political influence. The task is to assign each claim a type, attribution label, scores, topic label, evidence needed, and confidence.",
+      "source_span": "0-100",
+      "claim_type": "event",
+      "source_text": "The article discusses the political implications of cryptocurrency and the influence of political action committees (PACs) on elections.",
+      "source_entity": "None",
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 1,
+      "attribution_score": 1.0,
+      "verifiability_score_raw": 1,
+      "verifiability_score": 1.0,
+      "emotional_loading_score_raw": 0,
+      "emotional_loading_score": 0.0,
+      "topic_label": "elections",
+      "evidence_needed": "The article mentions specific political action committees and their activities, which can be verified through official records and news reports.",
+      "confidence": 0.95
+    },
+    {
+      "claim_id": "C2",
+      "claim_text": "The article discusses the political implications of cryptocurrency and the influence of political action committees (PACs) on elections.",
+      "source_span": "101-200",
+      "claim_type": "event",
+      "source_text": "The article discusses the political implications of cryptocurrency and the influence of political action committees (PACs) on elections.",
+      "source_entity": "None",
+      "attribution_label": "named_verifiable",
+      "attribution_score_raw": 1,
+      "attribution_score": 1.0,
+      "verifiability_score_raw": 1,
+      "verifiability_score": 1.0,
+      "emotional_loading_score_raw": 0,
+      "emotional_loading_score": 0.0,
+      "topic_label": "elections",
+      "evidence_needed": "The article mentions specific political action committees and their activities, which can be verified through official records and news reports.",
+      "confidence": 0.95
+    }
+  ]
+}

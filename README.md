@@ -15,16 +15,18 @@ No fact-checking is performed. This is structured annotation for later human rev
 - Python 3.9+ (tested with Python 3.12)
 - Ollama installed and runnable from command line
 - No third-party Python package is required
+- Default model: `qwen3:4b`
 
 ## Ensure Ollama Is Available
 1. Check Ollama:
    - `ollama --version`
 2. Pull model manually (optional but recommended before first run):
    - `ollama pull qwen3:4b`
-2. The script will:
-   - check local models
-   - attempt to pull `qwen3:4b` automatically
-   - if pull fails, try local qwen fallback names already present
+   - `ollama pull qwen3:8b`
+3. The script will:
+   - check local models via `ollama list`
+   - stop with an explicit error if `--model` is not present locally
+   - print guidance to run `ollama pull <model_name>`
 
 ## Local API Smoke Test
 You can test local Ollama `/api/chat` directly:
@@ -46,6 +48,19 @@ From project root:
 
 ```powershell
 python run_trial_annotation.py --mode smoke
+```
+
+Specify model explicitly:
+
+```powershell
+python run_trial_annotation.py --mode smoke --model qwen3:4b
+python run_trial_annotation.py --mode full-short --model qwen3:8b
+```
+
+If the specified model is not found in local `ollama list`, the run stops with a clear error and tells you to run:
+
+```powershell
+ollama pull <model_name>
 ```
 
 Available modes:
@@ -95,16 +110,8 @@ outputs/
 - Per-article final complete output: `article_<id>.json`
 
 ## Output Files
-- `outputs/trial_annotations.json`
-  - structured annotation output
-  - includes selected article ids, skipped reason stats, per-article merged outputs
-- `outputs/trial_report.md`
-  - short feasibility report
-  - selected articles and reasons
-  - skipped reasons
-  - completion status and model instability summary
-- `outputs/raw_stage_responses/*.txt`
-  - raw model responses per stage/attempt for debugging
+- All outputs are written under per-run folders in `outputs/runs/<timestamp>_<mode>/`
+- Use `outputs/runs/latest.txt` to quickly locate the newest run
 
 ## Why Multi-Stage Prompting Is Required
 For 4B models, single-shot execution often causes:
